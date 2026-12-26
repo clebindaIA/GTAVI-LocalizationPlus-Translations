@@ -12,6 +12,7 @@
 {"cue_id":"music_1f47ae54_c0012","source_rev":1,"text":"把我的手杖递给我。","status":"approved"}
 {"cue_id":"music_1f47ae54_c0013","source_rev":1,"text":"是的，我正从你的窗户往外看。","status":"approved"}
 {"cue_id":"music_1f47ae54_c0014","source_rev":1,"text":"宝贝，你男人来了。","status":"approved"}
+{"cue_id":"music_1f47ae54_c0022","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_1f47ae54_c0015","source_rev":1,"text":"我爱你，宝贝。","status":"approved"}
 {"cue_id":"music_1f47ae54_c0016","source_rev":1,"text":"我就是情不自禁。","status":"approved"}
 {"cue_id":"music_1f47ae54_c0017","source_rev":1,"text":"我不会亏待你，宝贝。","status":"approved"}
@@ -19,37 +20,49 @@
 {"cue_id":"music_1f47ae54_c0019","source_rev":1,"text":"把我的手杖递给我。","status":"approved"}
 {"cue_id":"music_1f47ae54_c0020","source_rev":1,"text":"是的，我正从你的窗户往外看。","status":"approved"}
 {"cue_id":"music_1f47ae54_c0021","source_rev":1,"text":"宝贝，你男人来了。","status":"approved"}
-{"cue_id":"music_312d3529_c0001","source_rev":1,"text":"就像我知道……","status":"approved"}
-{"cue_id":"music_312d3529_c0002","source_rev":1,"text":"嗯哼。","status":"approved"}
-{"cue_id":"music_312d3529_c0003","source_rev":1,"text":"姑娘，你的爱……","status":"approved"}
-{"cue_id":"music_312d3529_c0004","source_rev":1,"text":"就像墙上悬挂的蒙娜丽莎 嗯哼","status":"approved"}
-{"cue_id":"music_312d3529_c0005","source_rev":1,"text":"你是如此动人 如此赏心悦目 嗯哼","status":"approved"}
-{"cue_id":"music_312d3529_c0006","source_rev":1,"text":"你给予甜蜜爱意的方式","status":"approved"}
-{"cue_id":"music_312d3529_c0007","source_rev":1,"text":"当你凝视我时 我双膝发软","status":"approved"}
-{"cue_id":"music_312d3529_c0008","source_rev":1,"text":"感恩你属于我","status":"approved"}
-{"cue_id":"music_312d3529_c0009","source_rev":1,"text":"你的甜蜜是我的软肋 耶","status":"approved"}
-{"cue_id":"music_312d3529_c0010","source_rev":1,"text":"女孩 你的甜蜜是我的软肋 耶耶","status":"approved"}
-{"cue_id":"music_312d3529_c0011","source_rev":1,"text":"哦 甜蜜 耶 是我的软肋 好吧","status":"approved"}
-{"cue_id":"music_312d3529_c0012","source_rev":1,"text":"但我确信 毫不在乎","status":"approved"}
-{"cue_id":"music_312d3529_c0013","source_rev":1,"text":"别人怎么议论 怎么闲言碎语","status":"approved"}
-{"cue_id":"music_312d3529_c0014","source_rev":1,"text":"其他女孩试图模仿你","status":"approved"}
-{"cue_id":"music_312d3529_c0015","source_rev":1,"text":"和其他男孩约会 嗯哼","status":"approved"}
-{"cue_id":"music_312d3529_c0016","source_rev":1,"text":"但我是这里唯一","status":"approved"}
-{"cue_id":"music_312d3529_c0017","source_rev":1,"text":"拥有真品的人","status":"approved"}
-{"cue_id":"music_312d3529_c0018","source_rev":1,"text":"甜蜜 女孩 那是我的软肋 嗯哼 嗯哼","status":"approved"}
-{"cue_id":"music_312d3529_c0019","source_rev":1,"text":"你的甜蜜 女孩 是我的软肋 哦耶","status":"approved"}
-{"cue_id":"music_312d3529_c0020","source_rev":1,"text":"你的甜蜜是我的软肋。","status":"approved"}
-{"cue_id":"music_312d3529_c0021","source_rev":1,"text":"姑娘，我的软肋就是你。","status":"approved"}
+{"cue_id":"music_312d3529_c0032","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_312d3529_c0033","source_rev":1,"text":"哦，姑娘，你我都心知肚明","status":"approved"}
+{"cue_id":"music_312d3529_c0002","source_rev":1,"text":"嗯哼","status":"approved"}
+{"cue_id":"music_312d3529_c0003","source_rev":2,"text":"姑娘，你的爱对我做了什么","status":"approved"}
+{"cue_id":"music_312d3529_c0004","source_rev":2,"text":"你就像挂在墙上的蒙娜丽莎，嗯哼","status":"approved"}
+{"cue_id":"music_312d3529_c0005","source_rev":1,"text":"你是一道美丽的风景，百看不厌，嗯哼","status":"approved"}
+{"cue_id":"music_312d3529_c0006","source_rev":1,"text":"你给予我甜蜜爱意的方式","status":"approved"}
+{"cue_id":"music_312d3529_c0034","source_rev":1,"text":"无论何时何地","status":"approved"}
+{"cue_id":"music_312d3529_c0007","source_rev":1,"text":"当你看着我，我双膝发软","status":"approved"}
+{"cue_id":"music_312d3529_c0008","source_rev":1,"text":"我多么感激你是我的","status":"approved"}
+{"cue_id":"music_312d3529_c0009","source_rev":1,"text":"你的甜蜜是我的软肋，是的","status":"approved"}
+{"cue_id":"music_312d3529_c0010","source_rev":2,"text":"姑娘，你的甜蜜是我的软肋，是的","status":"approved"}
+{"cue_id":"music_312d3529_c0011","source_rev":2,"text":"甜蜜，就是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0035","source_rev":1,"text":"你的甜蜜是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0036","source_rev":1,"text":"他们都觉得我是个傻瓜","status":"approved"}
+{"cue_id":"music_312d3529_c0037","source_rev":1,"text":"因为爱着你","status":"approved"}
+{"cue_id":"music_312d3529_c0038","source_rev":1,"text":"这样爱着你","status":"approved"}
+{"cue_id":"music_312d3529_c0039","source_rev":1,"text":"但有一点我很确定","status":"approved"}
+{"cue_id":"music_312d3529_c0012","source_rev":2,"text":"我根本不在乎","status":"approved"}
+{"cue_id":"music_312d3529_c0013","source_rev":1,"text":"别人怎么说，别人怎么说","status":"approved"}
+{"cue_id":"music_312d3529_c0014","source_rev":1,"text":"别的女孩都想模仿你","status":"approved"}
+{"cue_id":"music_312d3529_c0015","source_rev":1,"text":"和别的男孩出去，嗯哼","status":"approved"}
+{"cue_id":"music_312d3529_c0016","source_rev":1,"text":"但这里是唯一一个","status":"approved"}
+{"cue_id":"music_312d3529_c0017","source_rev":1,"text":"拥有真正好姑娘的人","status":"approved"}
+{"cue_id":"music_312d3529_c0018","source_rev":2,"text":"甜蜜，姑娘，那就是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0040","source_rev":1,"text":"你的甜蜜，哦，是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0019","source_rev":1,"text":"姑娘，你的甜蜜是我的软肋，哦耶","status":"approved"}
+{"cue_id":"music_312d3529_c0020","source_rev":2,"text":"你的甜蜜是我的软肋，而我的软肋就是你","status":"approved"}
+{"cue_id":"music_312d3529_c0041","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_312d3529_c0022","source_rev":1,"text":"你的甜蜜是我的软肋","status":"approved"}
-{"cue_id":"music_312d3529_c0023","source_rev":1,"text":"亲爱的 你的甜蜜是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0042","source_rev":1,"text":"甜蜜，亲爱的，你的甜蜜是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0023","source_rev":1,"text":"亲爱的，你的甜蜜是我的软肋","status":"approved"}
 {"cue_id":"music_312d3529_c0024","source_rev":1,"text":"甜蜜是我的软肋","status":"approved"}
-{"cue_id":"music_312d3529_c0025","source_rev":1,"text":"甜蜜 软肋 耶 哦哦哦哦 耶","status":"approved"}
-{"cue_id":"music_312d3529_c0026","source_rev":1,"text":"我的软肋，你的甜蜜","status":"approved"}
+{"cue_id":"music_312d3529_c0025","source_rev":1,"text":"甜蜜，软肋，耶，哦，哦，哦，哦，耶","status":"approved"}
+{"cue_id":"music_312d3529_c0026","source_rev":2,"text":"我的软肋，你的甜蜜，耶","status":"approved"}
 {"cue_id":"music_312d3529_c0027","source_rev":1,"text":"甜蜜是我的软肋","status":"approved"}
-{"cue_id":"music_312d3529_c0028","source_rev":1,"text":"你的甜蜜是我的软肋 耶耶","status":"approved"}
-{"cue_id":"music_312d3529_c0029","source_rev":1,"text":"甜蜜是我的软肋 耶耶","status":"approved"}
-{"cue_id":"music_312d3529_c0030","source_rev":1,"text":"甜蜜是我的软肋 耶耶","status":"approved"}
-{"cue_id":"music_312d3529_c0031","source_rev":1,"text":"甜蜜是我的软肋 耶耶","status":"approved"}
+{"cue_id":"music_312d3529_c0043","source_rev":1,"text":"甜蜜是我的软肋","status":"approved"}
+{"cue_id":"music_312d3529_c0028","source_rev":2,"text":"甜蜜是我的软肋，耶，耶","status":"approved"}
+{"cue_id":"music_312d3529_c0044","source_rev":1,"text":"甜蜜是我的软肋，耶，耶","status":"approved"}
+{"cue_id":"music_312d3529_c0029","source_rev":1,"text":"甜蜜是我的软肋，耶，耶","status":"approved"}
+{"cue_id":"music_312d3529_c0045","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_312d3529_c0030","source_rev":1,"text":"甜蜜是我的软肋，耶，耶","status":"approved"}
+{"cue_id":"music_312d3529_c0031","source_rev":1,"text":"甜蜜是我的软肋，耶，耶","status":"approved"}
 {"cue_id":"music_4eaf720e_c0077","source_rev":1,"text":"收听歌曲与蓝调之王的频道","status":"approved"}
 {"cue_id":"music_4eaf720e_c0078","source_rev":1,"text":"身负使命的人","status":"approved"}
 {"cue_id":"music_4eaf720e_c0003","source_rev":1,"text":"我看不到任何竞争者","status":"approved"}
@@ -84,12 +97,12 @@
 {"cue_id":"music_4eaf720e_c0045","source_rev":1,"text":"麻烦来了，哦","status":"approved"}
 {"cue_id":"music_4eaf720e_c0046","source_rev":1,"text":"麻烦来了，哦","status":"approved"}
 {"cue_id":"music_4eaf720e_c0047","source_rev":1,"text":"麻烦正缠上我的事","status":"approved"}
-{"cue_id":"music_4eaf720e_c0048","source_rev":2,"text":"只管轻轻哼着，慢慢来","status":"approved"}
+{"cue_id":"music_4eaf720e_c0048","source_rev":3,"text":"只管轻轻哼着，慢慢来","status":"approved"}
 {"cue_id":"music_4eaf720e_c0049","source_rev":1,"text":"顺其自然吧","status":"approved"}
 {"cue_id":"music_4eaf720e_c0050","source_rev":1,"text":"我不会无聊，也不会害人，哦","status":"approved"}
 {"cue_id":"music_4eaf720e_c0051","source_rev":1,"text":"我没干见不得人的事","status":"approved"}
 {"cue_id":"music_4eaf720e_c0052","source_rev":1,"text":"我确定，兄弟","status":"approved"}
-{"cue_id":"music_4eaf720e_c0053","source_rev":2,"text":"我不偷别人的东西","status":"approved"}
+{"cue_id":"music_4eaf720e_c0053","source_rev":3,"text":"我不偷别人的东西","status":"approved"}
 {"cue_id":"music_4eaf720e_c0054","source_rev":1,"text":"加入我的车队","status":"approved"}
 {"cue_id":"music_4eaf720e_c0055","source_rev":1,"text":"我们正烧得火热","status":"approved"}
 {"cue_id":"music_4eaf720e_c0056","source_rev":1,"text":"我已经抽上了大麻","status":"approved"}
@@ -122,14 +135,32 @@
 {"cue_id":"music_4eaf720e_c0075","source_rev":1,"text":"麻烦正缠上我的事","status":"approved"}
 {"cue_id":"music_4eaf720e_c0076","source_rev":1,"text":"只管轻轻松松，慢慢来","status":"approved"}
 {"cue_id":"music_8a54db51_c0001","source_rev":1,"text":"即便你心知肚明","status":"approved"}
-{"cue_id":"music_8a54db51_c0002","source_rev":1,"text":"努力不去显露","status":"approved"}
-{"cue_id":"music_8a54db51_c0003","source_rev":1,"text":"是你牵动着我","status":"approved"}
+{"cue_id":"music_8a54db51_c0002","source_rev":1,"text":"努力不表现出来","status":"approved"}
+{"cue_id":"music_8a54db51_c0010","source_rev":1,"text":"我如此渴望","status":"approved"}
+{"cue_id":"music_8a54db51_c0011","source_rev":1,"text":"碗里空空如也","status":"approved"}
+{"cue_id":"music_8a54db51_c0012","source_rev":1,"text":"我永远吃不饱","status":"approved"}
+{"cue_id":"music_8a54db51_c0013","source_rev":1,"text":"只要一点点","status":"approved"}
+{"cue_id":"music_8a54db51_c0003","source_rev":1,"text":"你如此打动我","status":"approved"}
+{"cue_id":"music_8a54db51_c0014","source_rev":1,"text":"用食物 是的","status":"approved"}
+{"cue_id":"music_8a54db51_c0015","source_rev":1,"text":"坏狗狗 最好放他走","status":"approved"}
+{"cue_id":"music_8a54db51_c0016","source_rev":1,"text":"造就摇滚明星 全场最佳","status":"approved"}
 {"cue_id":"music_8a54db51_c0004","source_rev":1,"text":"我不在乎 今夜只想吃饱","status":"approved"}
 {"cue_id":"music_8a54db51_c0005","source_rev":1,"text":"解开牵引绳 是啊 你该放他走","status":"approved"}
-{"cue_id":"music_8a54db51_c0006","source_rev":1,"text":"带他去往草地 轻轻碰一碰 他小小的脚尖","status":"approved"}
+{"cue_id":"music_8a54db51_c0017","source_rev":1,"text":"坏狗狗 最好放他走","status":"approved"}
+{"cue_id":"music_8a54db51_c0006","source_rev":1,"text":"带他去草地 轻碰他小小的脚尖","status":"approved"}
 {"cue_id":"music_8a54db51_c0007","source_rev":1,"text":"我不在乎 今夜只想吃饱","status":"approved"}
+{"cue_id":"music_8a54db51_c0018","source_rev":1,"text":"你如此打动我","status":"approved"}
+{"cue_id":"music_8a54db51_c0019","source_rev":1,"text":"用食物 是的","status":"approved"}
+{"cue_id":"music_8a54db51_c0020","source_rev":1,"text":"把我从这地狱里救出来","status":"approved"}
 {"cue_id":"music_8a54db51_c0008","source_rev":1,"text":"今夜就敲响那声铃","status":"approved"}
+{"cue_id":"music_8a54db51_c0021","source_rev":1,"text":"把我从这地狱里救出来","status":"approved"}
 {"cue_id":"music_8a54db51_c0009","source_rev":1,"text":"今夜就敲响那声铃","status":"approved"}
+{"cue_id":"music_8a54db51_c0022","source_rev":1,"text":"纯音乐","status":"approved"}
+{"cue_id":"music_8a54db51_c0023","source_rev":1,"text":"你如此打动我","status":"approved"}
+{"cue_id":"music_8a54db51_c0024","source_rev":1,"text":"用食物 是的","status":"approved"}
+{"cue_id":"music_8a54db51_c0025","source_rev":1,"text":"你如此打动我","status":"approved"}
+{"cue_id":"music_8a54db51_c0026","source_rev":1,"text":"用食物 是的","status":"approved"}
+{"cue_id":"music_8a54db51_c0027","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_904f30c4_c0001","source_rev":1,"text":"今晚我们即启程 不思对错","status":"approved"}
 {"cue_id":"music_904f30c4_c0002","source_rev":1,"text":"今夜就远航 伴着电台之歌","status":"approved"}
 {"cue_id":"music_904f30c4_c0003","source_rev":1,"text":"若我沉沦下去 请救救我","status":"approved"}
@@ -146,6 +177,7 @@
 {"cue_id":"music_904f30c4_c0014","source_rev":1,"text":"你让我心碎","status":"approved"}
 {"cue_id":"music_904f30c4_c0015","source_rev":1,"text":"但奈何 你让我动了情 亲爱的","status":"approved"}
 {"cue_id":"music_904f30c4_c0016","source_rev":1,"text":"的确 你让我动了真心","status":"approved"}
+{"cue_id":"music_904f30c4_c0029","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_904f30c4_c0017","source_rev":1,"text":"我要做 穿着灯芯绒裤的 那个男孩","status":"approved"}
 {"cue_id":"music_904f30c4_c0018","source_rev":1,"text":"而你是 高中舞会上的 那个女孩","status":"approved"}
 {"cue_id":"music_904f30c4_c0019","source_rev":1,"text":"无论我去哪里 都跟我一起奔跑吧","status":"approved"}
@@ -230,6 +262,15 @@
 {"cue_id":"music_aa17e1b9_c0033","source_rev":1,"text":"点燃我的热情","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0034","source_rev":1,"text":"吹旺我的火焰","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0035","source_rev":1,"text":"带上我，带上我，带上我离开","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0045","source_rev":1,"text":"[无词人声]","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0046","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0047","source_rev":1,"text":"有你在身旁","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0048","source_rev":1,"text":"整夜，一次又一次","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0049","source_rev":1,"text":"一次又一次，再来一遍","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0050","source_rev":1,"text":"再来一遍","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0051","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0052","source_rev":1,"text":"哦 宝贝 我太想要你了","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0053","source_rev":1,"text":"宝贝，宝贝，宝贝，宝贝","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0036","source_rev":1,"text":"宝贝，宝贝，宝贝，宝贝","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0037","source_rev":1,"text":"哦 我变得如此兴奋","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0038","source_rev":1,"text":"当我在你身旁时 宝贝","status":"approved"}
@@ -239,118 +280,118 @@
 {"cue_id":"music_aa17e1b9_c0042","source_rev":1,"text":"宝贝，宝贝，宝贝，宝贝","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0043","source_rev":1,"text":"哦 我变得如此兴奋","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0044","source_rev":1,"text":"当我在你身旁时 宝贝","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0001","source_rev":1,"text":"灼热阳光照耀着翘臀","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0002","source_rev":1,"text":"总觉得这种感觉好久没有了","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0003","source_rev":1,"text":"让大家跳起来 我随时都认真","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0004","source_rev":1,"text":"过着我的生活 这趟旅程永不终结","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0005","source_rev":1,"text":"气温攀升 情绪高涨","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0006","source_rev":1,"text":"才不在乎谁的目光","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0007","source_rev":1,"text":"咚锵赚大钱","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0008","source_rev":1,"text":"这就是我的风格","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0009","source_rev":1,"text":"尽情玩乐 因为今日不再来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0010","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0011","source_rev":1,"text":"派对现在开始","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0012","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0013","source_rev":1,"text":"从头顶到脚尖","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0014","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0015","source_rev":1,"text":"最爱尽情玩耍","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0016","source_rev":1,"text":"扭起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0017","source_rev":1,"text":"摇晃大胸 火车呜呜响","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0018","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0019","source_rev":1,"text":"派对现在开始","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0020","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0021","source_rev":1,"text":"从头顶到脚尖","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0022","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0023","source_rev":1,"text":"最爱尽情玩耍","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0024","source_rev":1,"text":"扭起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0025","source_rev":1,"text":"摇晃大胸 火车呜呜响","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0026","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0027","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0028","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0029","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0030","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0031","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0032","source_rev":1,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0033","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0034","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0035","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0036","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0037","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0038","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0039","source_rev":1,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0040","source_rev":1,"text":"咕咚、咕咚、咕咚","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0041","source_rev":1,"text":"咕咚、咕咚、咕咚","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0042","source_rev":1,"text":"咕咚、咕咚、咕咚","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0043","source_rev":1,"text":"咕咚、咕咚、咕咚","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0044","source_rev":1,"text":"现在还没开始","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0045","source_rev":1,"text":"老子现在还没开始","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0046","source_rev":1,"text":"想干就干才是男人啊，笨蛋","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0047","source_rev":1,"text":"放弃就完蛋还早还早还早","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0048","source_rev":1,"text":"怎样都无所谓","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0049","source_rev":1,"text":"完全不在乎","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0050","source_rev":1,"text":"从零冲到巅峰","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0051","source_rev":1,"text":"愚蠢的大人晚安吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0052","source_rev":1,"text":"耶 耶 耶 耶 耶 耶","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0053","source_rev":1,"text":"超级舒服","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0054","source_rev":1,"text":"啊 啊 啊 啊 啊 啊","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0055","source_rev":1,"text":"宝贝，你让我神魂颠倒","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0056","source_rev":1,"text":"（跑 跑 跑 跑 跑 跑）","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0057","source_rev":1,"text":"尽情做你想做的","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0058","source_rev":1,"text":"哈 哈 哈 哈","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0059","source_rev":1,"text":"哒啦哒哒 哒啦哒","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0060","source_rev":1,"text":"拉塔真开心啊","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0061","source_rev":1,"text":"咕咚、咕咚、咕咚、咕咚","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0062","source_rev":1,"text":"咕咚、咕咚、咕咚、咕咚","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0063","source_rev":1,"text":"灼热阳光照耀着翘臀","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0064","source_rev":1,"text":"总觉得这种感觉好久没有了","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0065","source_rev":1,"text":"让大家跳起来 我随时都认真","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0066","source_rev":1,"text":"过着我的生活 这趟旅程永不终结","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0067","source_rev":1,"text":"气温攀升 情绪高涨","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0068","source_rev":1,"text":"才不在乎谁的目光","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0069","source_rev":1,"text":"咚锵赚大钱","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0070","source_rev":1,"text":"这就是我的风格","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0071","source_rev":1,"text":"尽情玩乐 因为今日不再来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0072","source_rev":1,"text":"我超棒","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0073","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0074","source_rev":1,"text":"不是这场喧闹","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0075","source_rev":1,"text":"玩得正嗨，你瞧，现在什么都搞不清","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0076","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0077","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0078","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0079","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0080","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0081","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0082","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0083","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0084","source_rev":1,"text":"派对现在开始","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0085","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0086","source_rev":1,"text":"从头顶到脚尖","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0087","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0088","source_rev":1,"text":"最爱尽情玩耍","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0089","source_rev":1,"text":"扭起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0090","source_rev":1,"text":"摇晃大胸 火车呜呜响","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0091","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0092","source_rev":1,"text":"派对现在开始","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0093","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0094","source_rev":1,"text":"从头顶到脚尖","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0095","source_rev":1,"text":"Yoppa Ratta","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0096","source_rev":1,"text":"最爱尽情玩耍","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0097","source_rev":1,"text":"扭起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0098","source_rev":1,"text":"摇晃大胸 火车呜呜响","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0099","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0100","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0101","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0102","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0103","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0104","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0105","source_rev":1,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0106","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0107","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0108","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0109","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0110","source_rev":1,"text":"喝吧喝吧喝吧","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0111","source_rev":1,"text":"(咕咚咕咚咕咚)","status":"approved"}
-{"cue_id":"music_bb5b51d7_c0112","source_rev":1,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0001","source_rev":2,"text":"灼热阳光照耀着翘臀","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0002","source_rev":2,"text":"总觉得这种感觉好久没有了","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0003","source_rev":2,"text":"让大家跳起来 我随时都认真","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0004","source_rev":2,"text":"过着我的生活 这趟旅程永不终结","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0005","source_rev":2,"text":"气温攀升 情绪高涨","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0006","source_rev":2,"text":"才不在乎谁的目光","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0007","source_rev":2,"text":"咚锵赚大钱","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0008","source_rev":2,"text":"这就是我的风格","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0009","source_rev":2,"text":"尽情玩乐 因为今日不再来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0010","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0011","source_rev":2,"text":"派对现在开始","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0012","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0013","source_rev":2,"text":"从头顶到脚尖","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0014","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0015","source_rev":2,"text":"最爱尽情玩耍","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0016","source_rev":2,"text":"扭起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0017","source_rev":2,"text":"摇晃大胸 火车呜呜响","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0018","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0019","source_rev":2,"text":"派对现在开始","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0020","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0021","source_rev":2,"text":"从头顶到脚尖","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0022","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0023","source_rev":2,"text":"最爱尽情玩耍","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0024","source_rev":2,"text":"扭起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0025","source_rev":2,"text":"摇晃大胸 火车呜呜响","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0026","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0027","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0028","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0029","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0030","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0031","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0032","source_rev":2,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0033","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0034","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0035","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0036","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0037","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0038","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0039","source_rev":2,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0040","source_rev":2,"text":"咕咚、咕咚、咕咚","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0041","source_rev":2,"text":"咕咚、咕咚、咕咚","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0042","source_rev":2,"text":"咕咚、咕咚、咕咚","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0043","source_rev":2,"text":"咕咚、咕咚、咕咚","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0044","source_rev":2,"text":"现在还没开始","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0045","source_rev":2,"text":"老子现在还没开始","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0046","source_rev":2,"text":"想干就干才是男人啊，笨蛋","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0047","source_rev":2,"text":"放弃就完蛋还早还早还早","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0048","source_rev":2,"text":"怎样都无所谓","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0049","source_rev":2,"text":"完全不在乎","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0050","source_rev":2,"text":"从零冲到巅峰","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0051","source_rev":2,"text":"愚蠢的大人晚安吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0052","source_rev":2,"text":"耶 耶 耶 耶 耶 耶","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0053","source_rev":2,"text":"超级舒服","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0054","source_rev":2,"text":"啊 啊 啊 啊 啊 啊","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0055","source_rev":2,"text":"宝贝，你让我神魂颠倒","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0056","source_rev":2,"text":"（跑 跑 跑 跑 跑 跑）","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0057","source_rev":2,"text":"尽情做你想做的","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0058","source_rev":2,"text":"哈 哈 哈 哈","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0059","source_rev":2,"text":"哒啦哒哒 哒啦哒","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0060","source_rev":2,"text":"拉塔真开心啊","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0061","source_rev":2,"text":"咕咚、咕咚、咕咚、咕咚","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0062","source_rev":2,"text":"咕咚、咕咚、咕咚、咕咚","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0063","source_rev":2,"text":"灼热阳光照耀着翘臀","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0064","source_rev":2,"text":"总觉得这种感觉好久没有了","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0065","source_rev":2,"text":"让大家跳起来 我随时都认真","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0066","source_rev":2,"text":"过着我的生活 这趟旅程永不终结","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0067","source_rev":2,"text":"气温攀升 情绪高涨","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0068","source_rev":2,"text":"才不在乎谁的目光","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0069","source_rev":2,"text":"咚锵赚大钱","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0070","source_rev":2,"text":"这就是我的风格","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0071","source_rev":2,"text":"尽情玩乐 因为今日不再来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0072","source_rev":2,"text":"我超棒","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0073","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0074","source_rev":2,"text":"不是这场喧闹","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0075","source_rev":2,"text":"玩得正嗨，你瞧，现在什么都搞不清","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0076","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0077","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0078","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0079","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0080","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0081","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0082","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0083","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0084","source_rev":2,"text":"派对现在开始","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0085","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0086","source_rev":2,"text":"从头顶到脚尖","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0087","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0088","source_rev":2,"text":"最爱尽情玩耍","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0089","source_rev":2,"text":"扭起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0090","source_rev":2,"text":"摇晃大胸 火车呜呜响","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0091","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0092","source_rev":2,"text":"派对现在开始","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0093","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0094","source_rev":2,"text":"从头顶到脚尖","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0095","source_rev":2,"text":"Yoppa Ratta","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0096","source_rev":2,"text":"最爱尽情玩耍","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0097","source_rev":2,"text":"扭起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0098","source_rev":2,"text":"摇晃大胸 火车呜呜响","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0099","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0100","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0101","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0102","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0103","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0104","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0105","source_rev":2,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0106","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0107","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0108","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0109","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0110","source_rev":2,"text":"喝吧喝吧喝吧","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0111","source_rev":2,"text":"(咕咚咕咚咕咚)","status":"approved"}
+{"cue_id":"music_bb5b51d7_c0112","source_rev":2,"text":"稀里糊涂 / 随心所欲跳起来","status":"approved"}
 {"cue_id":"music_d57df41e_c0001","source_rev":1,"text":"好吧，她归你了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0002","source_rev":1,"text":"我不要她了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0003","source_rev":1,"text":"反正她也没爱过我。","status":"approved"}

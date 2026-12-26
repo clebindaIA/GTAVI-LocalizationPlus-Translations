@@ -3,5 +3,10 @@
   "unit_id": "music/songs/bucket-q",
   "title": "music: songs / bucket-q",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_356943c2_c0013",
+    "music_41cf086d_c0008",
+    "music_41cf086d_c0011",
+    "music_ca4d2d60_c0007"
+  ]
 }
