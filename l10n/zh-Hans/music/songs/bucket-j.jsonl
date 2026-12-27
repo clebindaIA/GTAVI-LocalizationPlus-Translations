@@ -15,16 +15,16 @@
 {"cue_id":"music_19b5fc7f_c0015","source_rev":1,"text":"一直在场。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0016","source_rev":1,"text":"年轻在学习。最好的那些更上层。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0017","source_rev":1,"text":"哟。","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0018","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0019","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0020","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0021","source_rev":1,"text":"[无词人声]","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0018","source_rev":2,"text":"[无词人声]","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0019","source_rev":2,"text":"[无词人声]","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0020","source_rev":2,"text":"[无词人声]","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0021","source_rev":2,"text":"[无词人声]","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0022","source_rev":1,"text":"嗨哟，","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0023","source_rev":1,"text":"我爱空灵的节拍，也爱那种——","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0024","source_rev":1,"text":"让人蹦起来的劲儿。冲进派对，卷支味儿冲的大麻，哟。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0025","source_rev":1,"text":"哟，你懂的，我只管按下播放。","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0026","source_rev":1,"text":"让 808 响起来，这音效绝对满分。好，走——","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0027","source_rev":1,"text":"起！哥们在台上跳得尽兴，钱也大把进账。","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0026","source_rev":2,"text":"让 808 响起来，这音效绝对满分。好，咱们","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0027","source_rev":2,"text":"走吧。哥们在台上跳得尽兴，钱也大把进账。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0028","source_rev":1,"text":"底鼓加踩镲，听那节拍炸开。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0029","source_rev":1,"text":"你知道听到两面鼓配着底鼓和节奏型时是什么感觉。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0030","source_rev":1,"text":"哟，哥们在锐舞里的风格和节奏型 是的，因为你知道那是我的风格","status":"approved"}
@@ -78,6 +78,8 @@
 {"cue_id":"music_20da9fb6_c0028","source_rev":1,"text":"我根本不想回家（永远不回去）","status":"approved"}
 {"cue_id":"music_20da9fb6_c0029","source_rev":1,"text":"这感觉就像活在仙境里（就像 就像天堂）","status":"approved"}
 {"cue_id":"music_20da9fb6_c0030","source_rev":1,"text":"我根本不想回家","status":"approved"}
+{"cue_id":"music_20da9fb6_c0039","source_rev":1,"text":"无词人声","status":"approved"}
+{"cue_id":"music_20da9fb6_c0040","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_20da9fb6_c0031","source_rev":1,"text":"这感觉就像活在仙境里","status":"approved"}
 {"cue_id":"music_20da9fb6_c0032","source_rev":1,"text":"我根本不想回家（我不要 不要回去）","status":"approved"}
 {"cue_id":"music_20da9fb6_c0033","source_rev":1,"text":"这感觉就像活在仙境里","status":"approved"}
@@ -176,6 +178,7 @@
 {"cue_id":"music_43403c30_c0020","source_rev":1,"text":"哦，我们可以让彼此快乐","status":"approved"}
 {"cue_id":"music_43403c30_c0021","source_rev":1,"text":"哦，我们可以让彼此快乐","status":"approved"}
 {"cue_id":"music_43403c30_c0022","source_rev":1,"text":"我们可以让彼此快乐","status":"approved"}
+{"cue_id":"music_43403c30_c0033","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_43403c30_c0023","source_rev":1,"text":"你能攀登高山","status":"approved"}
 {"cue_id":"music_43403c30_c0024","source_rev":1,"text":"游过大海","status":"approved"}
 {"cue_id":"music_43403c30_c0025","source_rev":1,"text":"纵身跃入烈火","status":"approved"}
@@ -186,53 +189,51 @@
 {"cue_id":"music_43403c30_c0030","source_rev":1,"text":"我们可以让彼此快乐","status":"approved"}
 {"cue_id":"music_43403c30_c0031","source_rev":1,"text":"我们可以让彼此快乐","status":"approved"}
 {"cue_id":"music_43403c30_c0032","source_rev":1,"text":"我们可以让彼此快乐","status":"approved"}
-{"cue_id":"music_586b12c3_c0001","source_rev":1,"text":"跟上节拍，我们的说唱一流","status":"approved"}
-{"cue_id":"music_586b12c3_c0002","source_rev":1,"text":"若我能去，若我能跳舞","status":"approved"}
-{"cue_id":"music_586b12c3_c0003","source_rev":1,"text":"来吧，别等待，看着我，让我们吃吧","status":"approved"}
-{"cue_id":"music_586b12c3_c0004","source_rev":1,"text":"怎么了男孩们，怎么了更好","status":"approved"}
-{"cue_id":"music_586b12c3_c0005","source_rev":1,"text":"谁知道那是最糟糕的时刻","status":"approved"}
-{"cue_id":"music_586b12c3_c0006","source_rev":1,"text":"你知道这氛围吗","status":"approved"}
-{"cue_id":"music_586b12c3_c0007","source_rev":1,"text":"埃贝莱·苏瓦，埃贝莱","status":"approved"}
-{"cue_id":"music_586b12c3_c0008","source_rev":1,"text":"宝贝别对我发火","status":"approved"}
-{"cue_id":"music_586b12c3_c0009","source_rev":1,"text":"来吧，苏瓦","status":"approved"}
-{"cue_id":"music_586b12c3_c0010","source_rev":1,"text":"哦多哦……埃德贝纳苏巴……埃德贝纳苏巴……埃德贝纳苏巴……","status":"approved"}
-{"cue_id":"music_586b12c3_c0011","source_rev":1,"text":"谁在跳舞","status":"approved"}
-{"cue_id":"music_586b12c3_c0012","source_rev":1,"text":"如果你来","status":"approved"}
-{"cue_id":"music_586b12c3_c0013","source_rev":1,"text":"你打赢了","status":"approved"}
-{"cue_id":"music_586b12c3_c0014","source_rev":1,"text":"你真美","status":"approved"}
-{"cue_id":"music_586b12c3_c0015","source_rev":1,"text":"我不在","status":"approved"}
-{"cue_id":"music_586b12c3_c0016","source_rev":1,"text":"认得钱","status":"approved"}
-{"cue_id":"music_586b12c3_c0017","source_rev":1,"text":"到死为止","status":"approved"}
-{"cue_id":"music_586b12c3_c0018","source_rev":1,"text":"埃马纽埃拉","status":"approved"}
-{"cue_id":"music_586b12c3_c0019","source_rev":1,"text":"哦多哦","status":"approved"}
-{"cue_id":"music_586b12c3_c0020","source_rev":1,"text":"谁在跳舞","status":"approved"}
-{"cue_id":"music_586b12c3_c0021","source_rev":1,"text":"哦多哦","status":"approved"}
-{"cue_id":"music_586b12c3_c0022","source_rev":1,"text":"谁在跳舞","status":"approved"}
-{"cue_id":"music_586b12c3_c0023","source_rev":1,"text":"哦多哦","status":"approved"}
-{"cue_id":"music_586b12c3_c0024","source_rev":1,"text":"我爱你","status":"approved"}
-{"cue_id":"music_586b12c3_c0025","source_rev":1,"text":"跳跳跳","status":"approved"}
-{"cue_id":"music_586b12c3_c0026","source_rev":1,"text":"我说我很好，热带风情","status":"approved"}
-{"cue_id":"music_586b12c3_c0027","source_rev":1,"text":"我一直在躲藏，他们尝到了大麻的味道","status":"approved"}
-{"cue_id":"music_586b12c3_c0028","source_rev":1,"text":"[约鲁巴语]","status":"approved"}
-{"cue_id":"music_586b12c3_c0029","source_rev":1,"text":"[约鲁巴语]","status":"approved"}
-{"cue_id":"music_586b12c3_c0030","source_rev":1,"text":"谁更大，如果他更大就以为我会放弃","status":"approved"}
-{"cue_id":"music_586b12c3_c0031","source_rev":1,"text":"我从他们唱'咚咚'起就在街头了","status":"approved"}
-{"cue_id":"music_586b12c3_c0032","source_rev":1,"text":"阿帕拉不是糖，看我的东西它们不是喂食器","status":"approved"}
-{"cue_id":"music_586b12c3_c0033","source_rev":1,"text":"说我活着这不是你曾经，小身体我的引擎更大","status":"approved"}
-{"cue_id":"music_586b12c3_c0034","source_rev":1,"text":"继续，走吧","status":"approved"}
-{"cue_id":"music_586b12c3_c0035","source_rev":1,"text":"[约鲁巴语呼喊]","status":"approved"}
-{"cue_id":"music_586b12c3_c0036","source_rev":1,"text":"[约鲁巴语呼喊]","status":"approved"}
-{"cue_id":"music_586b12c3_c0037","source_rev":1,"text":"[约鲁巴语]","status":"approved"}
-{"cue_id":"music_586b12c3_c0038","source_rev":1,"text":"[约鲁巴语]","status":"approved"}
-{"cue_id":"music_586b12c3_c0039","source_rev":1,"text":"我不在了，在这里","status":"approved"}
-{"cue_id":"music_586b12c3_c0040","source_rev":1,"text":"你看起来很好，杰拉","status":"approved"}
-{"cue_id":"music_586b12c3_c0041","source_rev":1,"text":"马努埃拉","status":"approved"}
-{"cue_id":"music_586b12c3_c0042","source_rev":1,"text":"[语气词]","status":"approved"}
-{"cue_id":"music_586b12c3_c0043","source_rev":1,"text":"[语气词]","status":"approved"}
-{"cue_id":"music_586b12c3_c0044","source_rev":1,"text":"我想做啊","status":"approved"}
-{"cue_id":"music_586b12c3_c0045","source_rev":1,"text":"[语气词]","status":"approved"}
-{"cue_id":"music_586b12c3_c0046","source_rev":1,"text":"我不想今天来","status":"approved"}
-{"cue_id":"music_586b12c3_c0047","source_rev":1,"text":"[语气词]","status":"approved"}
+{"cue_id":"music_43403c30_c0034","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_586b12c3_c0001","source_rev":2,"text":"收听声音与蓝调之王","status":"approved"}
+{"cue_id":"music_586b12c3_c0048","source_rev":1,"text":"你难道做不到","status":"approved"}
+{"cue_id":"music_586b12c3_c0002","source_rev":2,"text":"我能否一起跳舞","status":"approved"}
+{"cue_id":"music_586b12c3_c0049","source_rev":1,"text":"来吧 Kola 别摆架子 你想让我改风格？","status":"approved"}
+{"cue_id":"music_586b12c3_c0004","source_rev":2,"text":"怎么了男孩们 联邦那边又如何","status":"approved"}
+{"cue_id":"music_586b12c3_c0050","source_rev":1,"text":"钱先生不浪费时间 你不记得了吗？","status":"approved"}
+{"cue_id":"music_586b12c3_c0051","source_rev":1,"text":"富豪大人 哦哦 埃贝莱苏 啊","status":"approved"}
+{"cue_id":"music_586b12c3_c0052","source_rev":1,"text":"让我们一路火力全开 别停下","status":"approved"}
+{"cue_id":"music_586b12c3_c0008","source_rev":2,"text":"我的甜心 因为你的身材太绝","status":"approved"}
+{"cue_id":"music_586b12c3_c0053","source_rev":1,"text":"你的屁股贴着我一晃一晃 快喊哈利路亚","status":"approved"}
+{"cue_id":"music_586b12c3_c0054","source_rev":1,"text":"乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0055","source_rev":1,"text":"我说乔哈 上吧","status":"approved"}
+{"cue_id":"music_586b12c3_c0056","source_rev":1,"text":"要是你来了","status":"approved"}
+{"cue_id":"music_586b12c3_c0057","source_rev":1,"text":"走出去","status":"approved"}
+{"cue_id":"music_586b12c3_c0014","source_rev":2,"text":"你的嘴像杜雷拉牌一样硬","status":"approved"}
+{"cue_id":"music_586b12c3_c0058","source_rev":1,"text":"我是哥斯拉","status":"approved"}
+{"cue_id":"music_586b12c3_c0059","source_rev":1,"text":"马拉多纳","status":"approved"}
+{"cue_id":"music_586b12c3_c0060","source_rev":1,"text":"一起去科切拉","status":"approved"}
+{"cue_id":"music_586b12c3_c0061","source_rev":1,"text":"埃曼纽拉","status":"approved"}
+{"cue_id":"music_586b12c3_c0062","source_rev":1,"text":"乔哈 乔哈 跳起乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0063","source_rev":1,"text":"我说乔哈 乔哈 跳起乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0064","source_rev":1,"text":"我说乔哈 乔哈 跳起乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0065","source_rev":1,"text":"我不想惹麻烦 跳吧乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0026","source_rev":2,"text":"我说就像热带风情 坎帕","status":"approved"}
+{"cue_id":"music_586b12c3_c0027","source_rev":2,"text":"我早就把它们藏起来 大麻","status":"approved"}
+{"cue_id":"music_586b12c3_c0028","source_rev":2,"text":"乔安娜翩翩起舞 像个加纳姑娘","status":"approved"}
+{"cue_id":"music_586b12c3_c0029","source_rev":2,"text":"她为我跳起家乡舞 我差点猛踩油门 慢点慢点","status":"approved"}
+{"cue_id":"music_586b12c3_c0030","source_rev":2,"text":"去他的 以为我会在乎？","status":"approved"}
+{"cue_id":"music_586b12c3_c0031","source_rev":2,"text":"我从他们敲锣打鼓时就在街头混了","status":"approved"}
+{"cue_id":"music_586b12c3_c0032","source_rev":2,"text":"Apala 不是 Soca 看我的队伍 可不是陪衬","status":"approved"}
+{"cue_id":"music_586b12c3_c0033","source_rev":2,"text":"英超不是欧足联 别看我个子小 引擎更猛 莱科","status":"approved"}
+{"cue_id":"music_586b12c3_c0066","source_rev":1,"text":"乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0067","source_rev":1,"text":"我说乔哈 上吧","status":"approved"}
+{"cue_id":"music_586b12c3_c0036","source_rev":2,"text":"要是你来了","status":"approved"}
+{"cue_id":"music_586b12c3_c0037","source_rev":2,"text":"走出去","status":"approved"}
+{"cue_id":"music_586b12c3_c0068","source_rev":1,"text":"你的嘴像杜雷拉牌一样硬","status":"approved"}
+{"cue_id":"music_586b12c3_c0069","source_rev":1,"text":"我是哥斯拉","status":"approved"}
+{"cue_id":"music_586b12c3_c0070","source_rev":1,"text":"马拉多纳","status":"approved"}
+{"cue_id":"music_586b12c3_c0071","source_rev":1,"text":"一起去科切拉","status":"approved"}
+{"cue_id":"music_586b12c3_c0072","source_rev":1,"text":"埃曼纽拉","status":"approved"}
+{"cue_id":"music_586b12c3_c0073","source_rev":1,"text":"乔哈 乔哈 跳起乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0074","source_rev":1,"text":"我说乔哈 乔哈 跳起乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0075","source_rev":1,"text":"我说乔哈 乔哈 跳起乔哈","status":"approved"}
+{"cue_id":"music_586b12c3_c0047","source_rev":2,"text":"我不想惹麻烦 跳吧乔哈","status":"approved"}
 {"cue_id":"music_6df663dc_c0001","source_rev":1,"text":"你说的话出卖了你","status":"approved"}
 {"cue_id":"music_6df663dc_c0002","source_rev":1,"text":"小心你叫出我名字的方式","status":"approved"}
 {"cue_id":"music_6df663dc_c0003","source_rev":1,"text":"退后，不要这样","status":"approved"}
@@ -290,12 +291,17 @@
 {"cue_id":"music_6df663dc_c0055","source_rev":1,"text":"面对现实，否则你会浪费这些光阴","status":"approved"}
 {"cue_id":"music_6df663dc_c0056","source_rev":1,"text":"什么也替代不了这些光阴","status":"approved"}
 {"cue_id":"music_786a3346_c0001","source_rev":2,"text":"他们永远、永远征服不了贾神（贾-贾-贾……）","status":"approved"}
+{"cue_id":"music_786a3346_c0008","source_rev":1,"text":"[无词人声]","status":"approved"}
+{"cue_id":"music_786a3346_c0009","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_786a3346_c0002","source_rev":2,"text":"贾神是得胜的犹大之狮","status":"approved"}
 {"cue_id":"music_786a3346_c0003","source_rev":1,"text":"他挣断锁链，让脏辫得自由","status":"approved"}
+{"cue_id":"music_786a3346_c0010","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_786a3346_c0004","source_rev":1,"text":"他是征服者","status":"approved"}
+{"cue_id":"music_786a3346_c0011","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_786a3346_c0005","source_rev":1,"text":"他是王","status":"approved"}
 {"cue_id":"music_786a3346_c0006","source_rev":1,"text":"赞美贾神（Yeah-hey）","status":"approved"}
 {"cue_id":"music_786a3346_c0007","source_rev":1,"text":"哇-哇-哇-哇-哈-哈","status":"approved"}
+{"cue_id":"music_786a3346_c0012","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0001","source_rev":1,"text":"啊 啊 啊 啊 啊 啊 啊","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0002","source_rev":1,"text":"我就想好好疯一把","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0003","source_rev":1,"text":"身姿，耶（尽情舞动）","status":"approved"}
@@ -335,6 +341,7 @@
 {"cue_id":"music_c6ae1de2_c0037","source_rev":1,"text":"尽情舞动","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0038","source_rev":1,"text":"尽情舞动","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0039","source_rev":1,"text":"尽情舞动","status":"approved"}
+{"cue_id":"music_dba61108_c0046","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_dba61108_c0001","source_rev":1,"text":"让我看 让我看 让我看","status":"approved"}
 {"cue_id":"music_dba61108_c0002","source_rev":1,"text":"你如何施展那个魔法","status":"approved"}
 {"cue_id":"music_dba61108_c0003","source_rev":1,"text":"那个让我尖叫的魔法","status":"approved"}
@@ -346,10 +353,10 @@
 {"cue_id":"music_dba61108_c0009","source_rev":1,"text":"我向你保证","status":"approved"}
 {"cue_id":"music_dba61108_c0010","source_rev":1,"text":"发誓要与你私奔到天涯","status":"approved"}
 {"cue_id":"music_dba61108_c0011","source_rev":1,"text":"要与你远走天涯","status":"approved"}
+{"cue_id":"music_dba61108_c0047","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_dba61108_c0012","source_rev":1,"text":"在眩晕边缘旋转时","status":"approved"}
 {"cue_id":"music_dba61108_c0013","source_rev":1,"text":"我吻了她的脸庞，又吻了她的头","status":"approved"}
-{"cue_id":"music_dba61108_c0014","source_rev":1,"text":"幻想千百种方式","status":"approved"}
-{"cue_id":"music_dba61108_c0015","source_rev":1,"text":"让她绽放光芒","status":"approved"}
+{"cue_id":"music_dba61108_c0014","source_rev":2,"text":"幻想千百种方式让她绽放光芒","status":"approved"}
 {"cue_id":"music_dba61108_c0016","source_rev":1,"text":"\"为何你总是遥不可及？\"","status":"approved"}
 {"cue_id":"music_dba61108_c0017","source_rev":1,"text":"她呢喃道","status":"approved"}
 {"cue_id":"music_dba61108_c0018","source_rev":1,"text":"\"难道永远不知我已深爱着你？\"","status":"approved"}
@@ -416,25 +423,36 @@
 {"cue_id":"music_e62901c4_c0034","source_rev":1,"text":"在生活的刺激消失很久之后","status":"approved"}
 {"cue_id":"music_e62901c4_c0035","source_rev":1,"text":"关于杰克和黛安娜的小曲","status":"approved"}
 {"cue_id":"music_e62901c4_c0036","source_rev":1,"text":"两个美国孩子竭尽全力","status":"approved"}
-{"cue_id":"music_ff250c0d_c0001","source_rev":1,"text":"总有人会因你而心碎","status":"approved"}
-{"cue_id":"music_ff250c0d_c0002","source_rev":1,"text":"总有人要为你所为付出代价","status":"approved"}
-{"cue_id":"music_ff250c0d_c0003","source_rev":1,"text":"多少颗心必须破碎 到底还要多少颗","status":"approved"}
-{"cue_id":"music_ff250c0d_c0004","source_rev":1,"text":"才能满足你 只为满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0005","source_rev":1,"text":"又一段情 又一个傻瓜","status":"approved"}
-{"cue_id":"music_ff250c0d_c0006","source_rev":1,"text":"陪你游戏","status":"approved"}
-{"cue_id":"music_ff250c0d_c0007","source_rev":1,"text":"又一段情 又一个傻瓜","status":"approved"}
-{"cue_id":"music_ff250c0d_c0008","source_rev":1,"text":"全都一样","status":"approved"}
-{"cue_id":"music_ff250c0d_c0009","source_rev":1,"text":"总有人会因你而心碎","status":"approved"}
-{"cue_id":"music_ff250c0d_c0010","source_rev":1,"text":"总有人要为你所为付出代价","status":"approved"}
-{"cue_id":"music_ff250c0d_c0011","source_rev":1,"text":"等你发现有颗不肯破碎的心时，已经太迟","status":"approved"}
-{"cue_id":"music_ff250c0d_c0012","source_rev":1,"text":"只为满足你 只为满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0013","source_rev":1,"text":"多少颗心必须破碎 到底还要多少颗","status":"approved"}
-{"cue_id":"music_ff250c0d_c0014","source_rev":1,"text":"才能满足你 只为满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0015","source_rev":1,"text":"只为满足你 满足你 满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0016","source_rev":1,"text":"总有人会因你而心碎","status":"approved"}
-{"cue_id":"music_ff250c0d_c0017","source_rev":1,"text":"总有人要为你所为付出代价","status":"approved"}
-{"cue_id":"music_ff250c0d_c0018","source_rev":1,"text":"等你发现有颗心不肯为了满足你而破碎时，已经太迟","status":"approved"}
-{"cue_id":"music_ff250c0d_c0019","source_rev":1,"text":"只为满足你 只为满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0020","source_rev":1,"text":"只为满足你 满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0021","source_rev":1,"text":"满足你","status":"approved"}
-{"cue_id":"music_ff250c0d_c0022","source_rev":1,"text":"总有人会因你而心碎","status":"approved"}
+{"cue_id":"music_ff250c0d_c0001","source_rev":1,"text":"有人会在你玩够之前受伤","status":"approved"}
+{"cue_id":"music_ff250c0d_c0002","source_rev":1,"text":"有人会为你做过的事付出代价","status":"approved"}
+{"cue_id":"music_ff250c0d_c0003","source_rev":1,"text":"多少颗心必须破碎 还要伤多少","status":"approved"}
+{"cue_id":"music_ff250c0d_c0023","source_rev":1,"text":"才能满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0004","source_rev":2,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0005","source_rev":1,"text":"另一段爱 另一个傻瓜","status":"approved"}
+{"cue_id":"music_ff250c0d_c0006","source_rev":1,"text":"来玩你的游戏","status":"approved"}
+{"cue_id":"music_ff250c0d_c0007","source_rev":1,"text":"另一段爱 另一个傻瓜","status":"approved"}
+{"cue_id":"music_ff250c0d_c0008","source_rev":1,"text":"他们全都一样","status":"approved"}
+{"cue_id":"music_ff250c0d_c0009","source_rev":1,"text":"有人会在你玩够之前受伤","status":"approved"}
+{"cue_id":"music_ff250c0d_c0010","source_rev":1,"text":"有人会为你做过的事付出代价","status":"approved"}
+{"cue_id":"music_ff250c0d_c0011","source_rev":2,"text":"等到为时已晚你才会发现","status":"approved"}
+{"cue_id":"music_ff250c0d_c0024","source_rev":1,"text":"一颗怎么都伤不透的心","status":"approved"}
+{"cue_id":"music_ff250c0d_c0025","source_rev":1,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0012","source_rev":2,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0026","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_ff250c0d_c0013","source_rev":2,"text":"多少颗心必须破碎","status":"approved"}
+{"cue_id":"music_ff250c0d_c0027","source_rev":1,"text":"还要付出多少","status":"approved"}
+{"cue_id":"music_ff250c0d_c0028","source_rev":1,"text":"才能满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0014","source_rev":2,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0029","source_rev":1,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0030","source_rev":1,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0031","source_rev":1,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0016","source_rev":1,"text":"有人会在你玩够之前受伤","status":"approved"}
+{"cue_id":"music_ff250c0d_c0017","source_rev":1,"text":"有人会为你做过的事付出代价","status":"approved"}
+{"cue_id":"music_ff250c0d_c0032","source_rev":1,"text":"等到为时已晚你才会发现","status":"approved"}
+{"cue_id":"music_ff250c0d_c0033","source_rev":1,"text":"一颗怎么都伤不透的心","status":"approved"}
+{"cue_id":"music_ff250c0d_c0021","source_rev":1,"text":"才能满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0034","source_rev":1,"text":"只为了满足你","status":"approved"}
+{"cue_id":"music_ff250c0d_c0035","source_rev":1,"text":"我太满足了","status":"approved"}
+{"cue_id":"music_ff250c0d_c0036","source_rev":1,"text":"我太满足了","status":"approved"}
+{"cue_id":"music_ff250c0d_c0037","source_rev":1,"text":"我太满足了","status":"approved"}
+{"cue_id":"music_ff250c0d_c0038","source_rev":1,"text":"我太满足了","status":"approved"}

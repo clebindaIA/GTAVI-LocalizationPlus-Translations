@@ -14,8 +14,7 @@
 {"cue_id":"music_01d27f0a_c0014","source_rev":1,"text":"你从一开始就在抗争","status":"approved"}
 {"cue_id":"music_01d27f0a_c0015","source_rev":1,"text":"早在我知道这件事之前很久","status":"approved"}
 {"cue_id":"music_01d27f0a_c0016","source_rev":1,"text":"危险降临","status":"approved"}
-{"cue_id":"music_01d27f0a_c0017","source_rev":1,"text":"而那危险就是","status":"approved"}
-{"cue_id":"music_01d27f0a_c0018","source_rev":1,"text":"堕入爱河","status":"approved"}
+{"cue_id":"music_01d27f0a_c0017","source_rev":2,"text":"而那危险就是堕入爱河","status":"approved"}
 {"cue_id":"music_01d27f0a_c0019","source_rev":1,"text":"在深沉的悲伤中","status":"approved"}
 {"cue_id":"music_01d27f0a_c0020","source_rev":1,"text":"他们俯视那颗最黑暗的心","status":"approved"}
 {"cue_id":"music_01d27f0a_c0021","source_rev":1,"text":"倘若我离你而去","status":"approved"}
@@ -28,7 +27,7 @@
 {"cue_id":"music_01d27f0a_c0028","source_rev":1,"text":"怪就怪我狂野不羁的内心","status":"approved"}
 {"cue_id":"music_01d27f0a_c0029","source_rev":1,"text":"怪我……狂野不羁的内心","status":"approved"}
 {"cue_id":"music_01d27f0a_c0030","source_rev":1,"text":"火上叠着火……雨落在我脸上","status":"approved"}
-{"cue_id":"music_01d27f0a_c0031","source_rev":1,"text":"骤升的体温  你能作甚","status":"approved"}
+{"cue_id":"music_01d27f0a_c0031","source_rev":1,"text":"骤升的体温 你能作甚","status":"approved"}
 {"cue_id":"music_01d27f0a_c0032","source_rev":1,"text":"在你心中最黑暗的地方狂野不羁","status":"approved"}
 {"cue_id":"music_01d27f0a_c0033","source_rev":1,"text":"那就是我需要你的地方","status":"approved"}
 {"cue_id":"music_01d27f0a_c0034","source_rev":1,"text":"我最需要你","status":"approved"}
@@ -39,16 +38,24 @@
 {"cue_id":"music_01d27f0a_c0039","source_rev":1,"text":"这是有原因的","status":"approved"}
 {"cue_id":"music_01d27f0a_c0040","source_rev":1,"text":"为何哪怕是天使","status":"approved"}
 {"cue_id":"music_01d27f0a_c0041","source_rev":1,"text":"都不会全盘放弃","status":"approved"}
+{"cue_id":"music_01d27f0a_c0052","source_rev":1,"text":"怪我吧，都怪我","status":"approved"}
 {"cue_id":"music_01d27f0a_c0042","source_rev":1,"text":"孩童们在何处","status":"approved"}
 {"cue_id":"music_01d27f0a_c0043","source_rev":1,"text":"他们是否已无可救药地深陷魔咒？","status":"approved"}
 {"cue_id":"music_01d27f0a_c0044","source_rev":1,"text":"怪就怪天使们","status":"approved"}
+{"cue_id":"music_01d27f0a_c0053","source_rev":1,"text":"怪我吧","status":"approved"}
+{"cue_id":"music_01d27f0a_c0054","source_rev":1,"text":"怪我吧","status":"approved"}
 {"cue_id":"music_01d27f0a_c0045","source_rev":1,"text":"原因何在","status":"approved"}
 {"cue_id":"music_01d27f0a_c0046","source_rev":1,"text":"不要归咎于我们狂野不羁的内心","status":"approved"}
+{"cue_id":"music_01d27f0a_c0055","source_rev":1,"text":"狂野的心","status":"approved"}
+{"cue_id":"music_01d27f0a_c0056","source_rev":1,"text":"狂野的心","status":"approved"}
+{"cue_id":"music_01d27f0a_c0057","source_rev":1,"text":"狂野的心","status":"approved"}
 {"cue_id":"music_01d27f0a_c0047","source_rev":1,"text":"即使在你心中最黑暗的地方","status":"approved"}
 {"cue_id":"music_01d27f0a_c0048","source_rev":1,"text":"在你心中最黑暗的地方狂野不羁","status":"approved"}
 {"cue_id":"music_01d27f0a_c0049","source_rev":1,"text":"哦，孩子们在哪儿？他们已深陷魔咒了吗？","status":"approved"}
 {"cue_id":"music_01d27f0a_c0050","source_rev":1,"text":"如今孩子们躺在那里，已深陷魔咒，哦。","status":"approved"}
 {"cue_id":"music_01d27f0a_c0051","source_rev":1,"text":"怪就怪我狂野不羁的内心","status":"approved"}
+{"cue_id":"music_01d27f0a_c0058","source_rev":1,"text":"怪我吧，都怪我","status":"approved"}
+{"cue_id":"music_01d27f0a_c0059","source_rev":1,"text":"怪我吧，都怪我","status":"approved"}
 {"cue_id":"music_03d34685_c0001","source_rev":1,"text":"你听见我了吗？","status":"approved"}
 {"cue_id":"music_03d34685_c0002","source_rev":1,"text":"你在乎吗？","status":"approved"}
 {"cue_id":"music_03d34685_c0003","source_rev":1,"text":"你听见我了吗？","status":"approved"}
@@ -59,12 +66,9 @@
 {"cue_id":"music_03d34685_c0008","source_rev":1,"text":"你望着我，像丢了魂","status":"approved"}
 {"cue_id":"music_03d34685_c0009","source_rev":1,"text":"就像翻到最后一页的感觉","status":"approved"}
 {"cue_id":"music_03d34685_c0010","source_rev":1,"text":"才发现刚才读的什么都没记住","status":"approved"}
-{"cue_id":"music_03d34685_c0011","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0012","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0013","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0014","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0015","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0016","source_rev":1,"text":"当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0012","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0014","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0016","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
 {"cue_id":"music_03d34685_c0017","source_rev":1,"text":"说什么都是白费","status":"approved"}
 {"cue_id":"music_03d34685_c0018","source_rev":1,"text":"当无人倾听","status":"approved"}
 {"cue_id":"music_03d34685_c0019","source_rev":1,"text":"不如去对着墙说话","status":"approved"}
@@ -73,12 +77,9 @@
 {"cue_id":"music_03d34685_c0022","source_rev":1,"text":"总得有什么来扭转方向","status":"approved"}
 {"cue_id":"music_03d34685_c0023","source_rev":1,"text":"人们让我们经历这些，给你错误的印象，这是一种可悲的状态","status":"approved"}
 {"cue_id":"music_03d34685_c0024","source_rev":1,"text":"真是可悲，我对自己说","status":"approved"}
-{"cue_id":"music_03d34685_c0025","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0026","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0027","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0028","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0029","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0030","source_rev":1,"text":"当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0026","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0028","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0030","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
 {"cue_id":"music_03d34685_c0031","source_rev":1,"text":"说什么都是白费","status":"approved"}
 {"cue_id":"music_03d34685_c0032","source_rev":1,"text":"你听见我了吗？","status":"approved"}
 {"cue_id":"music_03d34685_c0033","source_rev":1,"text":"你在乎吗？","status":"approved"}
@@ -95,17 +96,12 @@
 {"cue_id":"music_03d34685_c0044","source_rev":1,"text":"媒体过载，用画面轰炸你","status":"approved"}
 {"cue_id":"music_03d34685_c0045","source_rev":1,"text":"越来越不可能引起注意","status":"approved"}
 {"cue_id":"music_03d34685_c0046","source_rev":1,"text":"谁回应我，趁我还没拔插头","status":"approved"}
-{"cue_id":"music_03d34685_c0047","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0048","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0049","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0050","source_rev":1,"text":"当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0048","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0050","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
 {"cue_id":"music_03d34685_c0051","source_rev":1,"text":"说什么都是白费","status":"approved"}
-{"cue_id":"music_03d34685_c0052","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0053","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0054","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0055","source_rev":1,"text":"当无人再倾听","status":"approved"}
-{"cue_id":"music_03d34685_c0056","source_rev":1,"text":"语言有何用","status":"approved"}
-{"cue_id":"music_03d34685_c0057","source_rev":1,"text":"当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0053","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0055","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
+{"cue_id":"music_03d34685_c0057","source_rev":2,"text":"语言有何用当无人再倾听","status":"approved"}
 {"cue_id":"music_03d34685_c0058","source_rev":1,"text":"说什么都是白费","status":"approved"}
 {"cue_id":"music_03d34685_c0059","source_rev":1,"text":"你听见我了吗？","status":"approved"}
 {"cue_id":"music_03d34685_c0060","source_rev":1,"text":"你在乎吗？","status":"approved"}
@@ -139,6 +135,7 @@
 {"cue_id":"music_04c3615c_c0020","source_rev":1,"text":"因为我们摇滚 我们摇滚 我们摇滚 我们摇滚","status":"approved"}
 {"cue_id":"music_04c3615c_c0021","source_rev":1,"text":"我们摇滚 我们摇滚 我们摇滚 我们摇滚","status":"approved"}
 {"cue_id":"music_04c3615c_c0022","source_rev":1,"text":"我们摇滚！","status":"approved"}
+{"cue_id":"music_04c3615c_c0039","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_04c3615c_c0023","source_rev":1,"text":"我们摇滚！","status":"approved"}
 {"cue_id":"music_04c3615c_c0024","source_rev":1,"text":"你望着他们的脸庞","status":"approved"}
 {"cue_id":"music_04c3615c_c0025","source_rev":1,"text":"你能看出端倪","status":"approved"}
@@ -163,6 +160,7 @@
 {"cue_id":"music_06f77d45_c0006","source_rev":1,"text":"别再用残忍将它伤害","status":"approved"}
 {"cue_id":"music_06f77d45_c0007","source_rev":1,"text":"让它安歇在宁静里 亲爱的","status":"approved"}
 {"cue_id":"music_06f77d45_c0008","source_rev":1,"text":"请轻轻走过我的心 别停留","status":"approved"}
+{"cue_id":"music_06f77d45_c0019","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_06f77d45_c0009","source_rev":1,"text":"我知道有天你会遇见新欢","status":"approved"}
 {"cue_id":"music_06f77d45_c0010","source_rev":1,"text":"我会感到你的心已变得像石头一样冰冷","status":"approved"}
 {"cue_id":"music_06f77d45_c0011","source_rev":1,"text":"但求你温柔地放开我的手","status":"approved"}
@@ -187,8 +185,8 @@
 {"cue_id":"music_2102ecde_c0012","source_rev":1,"text":"每个黑鬼都被耍了 他被套牢了","status":"approved"}
 {"cue_id":"music_2102ecde_c0013","source_rev":1,"text":"每个婊子来都被套牢","status":"approved"}
 {"cue_id":"music_2102ecde_c0014","source_rev":1,"text":"让黑鬼下场雨 淋个透（雨）","status":"approved"}
-{"cue_id":"music_2102ecde_c0015","source_rev":1,"text":"回到家，过得像教皇一样（耶）","status":"approved"}
-{"cue_id":"music_2102ecde_c0016","source_rev":1,"text":"开着雪佛兰雪佛兰谢维尔来 压着个骚货（吱）","status":"approved"}
+{"cue_id":"music_2102ecde_c0015","source_rev":2,"text":"回到家，过得像教皇一样（耶）","status":"approved"}
+{"cue_id":"music_2102ecde_c0016","source_rev":2,"text":"开着雪佛兰雪佛兰谢维尔来 压着个骚货（吱）","status":"approved"}
 {"cue_id":"music_2102ecde_c0017","source_rev":1,"text":"老式座驾黯然失色","status":"approved"}
 {"cue_id":"music_2102ecde_c0018","source_rev":1,"text":"卡车喷着滚滚浓烟（耶，耶）","status":"approved"}
 {"cue_id":"music_2102ecde_c0019","source_rev":1,"text":"从身后撕下她的丁字裤","status":"approved"}
@@ -315,7 +313,7 @@
 {"cue_id":"music_300d5c9b_c0038","source_rev":1,"text":"共饮樱桃甜酒","status":"approved"}
 {"cue_id":"music_300d5c9b_c0039","source_rev":1,"text":"我们不必宽衣解带","status":"approved"}
 {"cue_id":"music_300d5c9b_c0040","source_rev":1,"text":"也能共享美妙时光","status":"approved"}
-{"cue_id":"music_300d5c9b_c0041","source_rev":1,"text":"整夜热舞狂欢","status":"approved"}
+{"cue_id":"music_300d5c9b_c0041","source_rev":2,"text":"我们可以跳舞狂欢一整晚","status":"approved"}
 {"cue_id":"music_300d5c9b_c0042","source_rev":1,"text":"共饮樱桃甜酒 嗯哼","status":"approved"}
 {"cue_id":"music_3101a10b_c0001","source_rev":1,"text":"当你爱上一位美丽的女人","status":"approved"}
 {"cue_id":"music_3101a10b_c0002","source_rev":1,"text":"这很难","status":"approved"}
@@ -329,13 +327,13 @@
 {"cue_id":"music_3101a10b_c0010","source_rev":1,"text":"当你爱上一位美丽的女人","status":"approved"}
 {"cue_id":"music_3101a10b_c0011","source_rev":1,"text":"这永无止境","status":"approved"}
 {"cue_id":"music_3101a10b_c0012","source_rev":1,"text":"你明知这很荒唐","status":"approved"}
-{"cue_id":"music_3101a10b_c0013","source_rev":1,"text":"你想信任她 可有人挂断了电话","status":"approved"}
+{"cue_id":"music_3101a10b_c0013","source_rev":2,"text":"你想信任她 可有人挂断了电话","status":"approved"}
 {"cue_id":"music_3101a10b_c0014","source_rev":1,"text":"当你接起听筒","status":"approved"}
 {"cue_id":"music_3101a10b_c0015","source_rev":1,"text":"你只能独自承受","status":"approved"}
 {"cue_id":"music_3101a10b_c0016","source_rev":1,"text":"或许只是自尊心作祟","status":"approved"}
 {"cue_id":"music_3101a10b_c0017","source_rev":1,"text":"问题是我以前受过骗","status":"approved"}
 {"cue_id":"music_3101a10b_c0018","source_rev":1,"text":"我的那些酒肉朋友和怯懦的恋人","status":"approved"}
-{"cue_id":"music_3101a10b_c0019","source_rev":1,"text":"但每次受伤都让我更加确信","status":"approved"}
+{"cue_id":"music_3101a10b_c0019","source_rev":2,"text":"但每次受伤都让我更加确信","status":"approved"}
 {"cue_id":"music_3101a10b_c0020","source_rev":1,"text":"当你爱上一位美丽的女人","status":"approved"}
 {"cue_id":"music_3101a10b_c0021","source_rev":1,"text":"你会注视她的眼眸","status":"approved"}
 {"cue_id":"music_3101a10b_c0022","source_rev":1,"text":"当你爱上一位美丽的女人","status":"approved"}
@@ -349,27 +347,56 @@
 {"cue_id":"music_3101a10b_c0030","source_rev":1,"text":"你会提防朋友","status":"approved"}
 {"cue_id":"music_3101a10b_c0031","source_rev":1,"text":"当你爱上一位美丽的女人","status":"approved"}
 {"cue_id":"music_3101a10b_c0032","source_rev":1,"text":"当你爱上一位美丽的女人","status":"approved"}
-{"cue_id":"music_4c524b6e_c0001","source_rev":1,"text":"在俱乐部看到我们可别慌张","status":"approved"}
-{"cue_id":"music_4c524b6e_c0002","source_rev":1,"text":"只要献上些许热情 像我这样为你的阵营撑场","status":"approved"}
-{"cue_id":"music_4c524b6e_c0003","source_rev":1,"text":"在这片地盘 够机灵就能挑到辣妹","status":"approved"}
-{"cue_id":"music_4c524b6e_c0004","source_rev":1,"text":"俱乐部后面有雪树伏特加","status":"approved"}
-{"cue_id":"music_4c524b6e_c0005","source_rev":1,"text":"开着改装车来 准备买断整个酒柜","status":"approved"}
-{"cue_id":"music_4c524b6e_c0006","source_rev":1,"text":"绝对绝对 我们可不是在演戏","status":"approved"}
-{"cue_id":"music_4c524b6e_c0007","source_rev":1,"text":"嘿 派对在哪开？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0008","source_rev":1,"text":"辣妹正在赶来 百加得酒在哪摆？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0009","source_rev":1,"text":"当然不会忘记我的兄弟帮派","status":"approved"}
-{"cue_id":"music_4c524b6e_c0010","source_rev":1,"text":"还有我的姐妹","status":"approved"}
-{"cue_id":"music_4c524b6e_c0011","source_rev":1,"text":"如果派对在你那里就大声喊出来","status":"approved"}
-{"cue_id":"music_4c524b6e_c0012","source_rev":1,"text":"躲哪去了姑娘？带上你闺蜜","status":"approved"}
-{"cue_id":"music_4c524b6e_c0013","source_rev":1,"text":"快到后面来 那里由我们掌控","status":"approved"}
-{"cue_id":"music_4c524b6e_c0014","source_rev":1,"text":"白T恤或三件套西装笔挺","status":"approved"}
-{"cue_id":"music_4c524b6e_c0015","source_rev":1,"text":"穿什么都不重要 关键看身边是谁","status":"approved"}
-{"cue_id":"music_4c524b6e_c0016","source_rev":1,"text":"齐聚俱乐部只为尽兴开怀","status":"approved"}
-{"cue_id":"music_4c524b6e_c0017","source_rev":1,"text":"嘿 派对在哪开？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0018","source_rev":1,"text":"辣妹正在赶来 百加得酒在哪摆？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0019","source_rev":1,"text":"不，我不能忘了我的姐妹","status":"approved"}
-{"cue_id":"music_4c524b6e_c0020","source_rev":1,"text":"派对在哪开","status":"approved"}
-{"cue_id":"music_4c524b6e_c0021","source_rev":1,"text":"如果派对在你那里就大声喊出来","status":"approved"}
+{"cue_id":"music_4c524b6e_c0042","source_rev":1,"text":"来吧，来吧，耶","status":"approved"}
+{"cue_id":"music_4c524b6e_c0043","source_rev":1,"text":"来吧，耶，来吧","status":"approved"}
+{"cue_id":"music_4c524b6e_c0044","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0045","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0046","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0047","source_rev":1,"text":"喔哦","status":"approved"}
+{"cue_id":"music_4c524b6e_c0048","source_rev":1,"text":"派对在哪儿，告诉我一声","status":"approved"}
+{"cue_id":"music_4c524b6e_c0001","source_rev":2,"text":"在夜店见到我们别大惊小怪","status":"approved"}
+{"cue_id":"music_4c524b6e_c0002","source_rev":1,"text":"给点面子，像我们一样亮出自己的地盘","status":"approved"}
+{"cue_id":"music_4c524b6e_c0003","source_rev":1,"text":"在这片儿，嘴甜点就能钓到靓妹","status":"approved"}
+{"cue_id":"music_4c524b6e_c0049","source_rev":1,"text":"坐副驾，有几个哥们已经到手了","status":"approved"}
+{"cue_id":"music_4c524b6e_c0004","source_rev":1,"text":"夜店后头摆着雪树伏特加","status":"approved"}
+{"cue_id":"music_4c524b6e_c0005","source_rev":1,"text":"踩着大轮毂杀到，准备把吧台包下来","status":"approved"}
+{"cue_id":"music_4c524b6e_c0006","source_rev":2,"text":"没错，我们可不是闹着玩","status":"approved"}
+{"cue_id":"music_4c524b6e_c0050","source_rev":1,"text":"不跟无趣的人混，进场地就开喊","status":"approved"}
+{"cue_id":"music_4c524b6e_c0007","source_rev":1,"text":"嘿，派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0008","source_rev":1,"text":"妞儿们正在路上，百加得在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0051","source_rev":1,"text":"酒瓶和模特，全都摆上","status":"approved"}
+{"cue_id":"music_4c524b6e_c0009","source_rev":2,"text":"我可忘不了我那帮兄弟","status":"approved"}
+{"cue_id":"music_4c524b6e_c0052","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0010","source_rev":1,"text":"还有我所有的妞儿","status":"approved"}
+{"cue_id":"music_4c524b6e_c0053","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0054","source_rev":1,"text":"就在夜店里","status":"approved"}
+{"cue_id":"music_4c524b6e_c0055","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0056","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0057","source_rev":1,"text":"就在场子里","status":"approved"}
+{"cue_id":"music_4c524b6e_c0058","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0059","source_rev":1,"text":"夜店里的姑娘都穿着最靓的行头","status":"approved"}
+{"cue_id":"music_4c524b6e_c0060","source_rev":1,"text":"露着肌肤，勾得人挪不开眼","status":"approved"}
+{"cue_id":"music_4c524b6e_c0012","source_rev":2,"text":"姑娘你去哪儿了？还有你的姐妹们","status":"approved"}
+{"cue_id":"music_4c524b6e_c0013","source_rev":1,"text":"快过来后头，我们这儿都安排好了","status":"approved"}
+{"cue_id":"music_4c524b6e_c0014","source_rev":1,"text":"穿白T恤还是三件套西装","status":"approved"}
+{"cue_id":"music_4c524b6e_c0015","source_rev":2,"text":"穿什么都不重要，重要的是跟谁一起来","status":"approved"}
+{"cue_id":"music_4c524b6e_c0061","source_rev":1,"text":"有人时髦，有人苦干","status":"approved"}
+{"cue_id":"music_4c524b6e_c0016","source_rev":2,"text":"都来夜店图个开心","status":"approved"}
+{"cue_id":"music_4c524b6e_c0017","source_rev":1,"text":"嘿，派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0018","source_rev":1,"text":"妞儿们正在路上，百加得在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0062","source_rev":1,"text":"酒瓶和模特，全都摆上","status":"approved"}
+{"cue_id":"music_4c524b6e_c0019","source_rev":2,"text":"我可忘不了我那帮兄弟","status":"approved"}
+{"cue_id":"music_4c524b6e_c0020","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0063","source_rev":1,"text":"还有我所有的妞儿","status":"approved"}
+{"cue_id":"music_4c524b6e_c0064","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0065","source_rev":1,"text":"就在夜店里","status":"approved"}
+{"cue_id":"music_4c524b6e_c0066","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0021","source_rev":2,"text":"派对就在你那儿，就喊出来","status":"approved"}
+{"cue_id":"music_4c524b6e_c0067","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0068","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0069","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0070","source_rev":1,"text":"喔哦","status":"approved"}
+{"cue_id":"music_4c524b6e_c0071","source_rev":1,"text":"派对在哪儿，告诉我一声","status":"approved"}
 {"cue_id":"music_4c524b6e_c0022","source_rev":1,"text":"狂欢永远不会太早收场","status":"approved"}
 {"cue_id":"music_4c524b6e_c0023","source_rev":1,"text":"我开车从他的 他的那小捷豹和奔驰旁驶过","status":"approved"}
 {"cue_id":"music_4c524b6e_c0024","source_rev":1,"text":"开着劳斯莱斯 不是那种带花茎的玫瑰","status":"approved"}
@@ -379,22 +406,37 @@
 {"cue_id":"music_4c524b6e_c0028","source_rev":1,"text":"随时准备转移 不在乎名声","status":"approved"}
 {"cue_id":"music_4c524b6e_c0029","source_rev":1,"text":"我比左眼更会带动气氛 快指路","status":"approved"}
 {"cue_id":"music_4c524b6e_c0030","source_rev":1,"text":"混着克里斯酒又有什么关系？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0031","source_rev":1,"text":"嘿 派对在哪开？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0032","source_rev":1,"text":"辣妹正在赶来 百加得酒在哪摆？","status":"approved"}
-{"cue_id":"music_4c524b6e_c0033","source_rev":1,"text":"当然不会忘记我的兄弟帮派","status":"approved"}
-{"cue_id":"music_4c524b6e_c0034","source_rev":1,"text":"还有我的姐妹","status":"approved"}
-{"cue_id":"music_4c524b6e_c0035","source_rev":1,"text":"都在俱乐部里","status":"approved"}
-{"cue_id":"music_4c524b6e_c0036","source_rev":1,"text":"派对要是在你那儿，就让我听你喊一声“哦哦”。","status":"approved"}
-{"cue_id":"music_4c524b6e_c0037","source_rev":1,"text":"如果派对在你那里就大声喊出来","status":"approved"}
-{"cue_id":"music_4c524b6e_c0038","source_rev":1,"text":"左边的 举起双手 挥起来","status":"approved"}
-{"cue_id":"music_4c524b6e_c0039","source_rev":1,"text":"右边的 举起双手 挥起来","status":"approved"}
-{"cue_id":"music_4c524b6e_c0040","source_rev":1,"text":"所有人 举起双手 挥起来","status":"approved"}
-{"cue_id":"music_4c524b6e_c0041","source_rev":1,"text":"当节奏再次响起 大家再来一次","status":"approved"}
+{"cue_id":"music_4c524b6e_c0072","source_rev":1,"text":"我们在贵宾区玩得正嗨","status":"approved"}
+{"cue_id":"music_4c524b6e_c0073","source_rev":1,"text":"打扮得够体面","status":"approved"}
+{"cue_id":"music_4c524b6e_c0031","source_rev":2,"text":"嘿，派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0032","source_rev":1,"text":"妞儿们正在路上，百加得在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0074","source_rev":1,"text":"酒瓶和模特，全都摆上","status":"approved"}
+{"cue_id":"music_4c524b6e_c0033","source_rev":2,"text":"我可忘不了我那帮兄弟","status":"approved"}
+{"cue_id":"music_4c524b6e_c0075","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0034","source_rev":1,"text":"还有我所有的妞儿","status":"approved"}
+{"cue_id":"music_4c524b6e_c0076","source_rev":1,"text":"派对在哪儿？","status":"approved"}
+{"cue_id":"music_4c524b6e_c0077","source_rev":1,"text":"就在夜店里，派对就在你那儿","status":"approved"}
+{"cue_id":"music_4c524b6e_c0078","source_rev":1,"text":"就喊出来","status":"approved"}
+{"cue_id":"music_4c524b6e_c0079","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0080","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0081","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0037","source_rev":2,"text":"喔哦，派对就在你那儿","status":"approved"}
+{"cue_id":"music_4c524b6e_c0082","source_rev":1,"text":"就喊出来","status":"approved"}
+{"cue_id":"music_4c524b6e_c0083","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0084","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0085","source_rev":1,"text":"喔哦（喔 喔 喔 喔）","status":"approved"}
+{"cue_id":"music_4c524b6e_c0086","source_rev":1,"text":"喔哦，派对就在你那儿","status":"approved"}
+{"cue_id":"music_4c524b6e_c0038","source_rev":1,"text":"左边的朋友，举起手来甩一甩","status":"approved"}
+{"cue_id":"music_4c524b6e_c0039","source_rev":1,"text":"右边的朋友，举起手来甩一甩","status":"approved"}
+{"cue_id":"music_4c524b6e_c0040","source_rev":1,"text":"所有人举起手来甩一甩","status":"approved"}
+{"cue_id":"music_4c524b6e_c0041","source_rev":2,"text":"等节奏绕回来，大家再来一遍","status":"approved"}
+{"cue_id":"music_4fbdbfa7_c0051","source_rev":1,"text":"有人告诉我，家里会出麻烦","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0001","source_rev":1,"text":"因为我们从不多言","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0002","source_rev":1,"text":"独处的时候","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0003","source_rev":1,"text":"那我们怎么知道","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0004","source_rev":1,"text":"知道哪里出了问题","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0005","source_rev":1,"text":"我们有自己的沟通方式","status":"approved"}
+{"cue_id":"music_4fbdbfa7_c0052","source_rev":1,"text":"它让家庭幸福美满","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0006","source_rev":1,"text":"没人像我这样做","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0007","source_rev":1,"text":"对我有那种令人着迷的吸引力","status":"approved"}
 {"cue_id":"music_4fbdbfa7_c0008","source_rev":1,"text":"继续用你的魅力迷住我","status":"approved"}
@@ -525,6 +567,7 @@
 {"cue_id":"music_541ce3d6_c0083","source_rev":1,"text":"抓住机会吧，你这个愚蠢的婊子","status":"approved"}
 {"cue_id":"music_541ce3d6_c0084","source_rev":1,"text":"抓住机会吧，你这个愚蠢的婊子","status":"approved"}
 {"cue_id":"music_541ce3d6_c0085","source_rev":1,"text":"抓住机会吧，你这个愚蠢的婊子","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0031","source_rev":1,"text":"从前往后，我要你转过身","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0001","source_rev":1,"text":"动起来，再回来","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0002","source_rev":1,"text":"低下头","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0003","source_rev":1,"text":"慢慢来","status":"approved"}
@@ -541,10 +584,15 @@
 {"cue_id":"music_5aab0ec5_c0014","source_rev":1,"text":"再回来","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0015","source_rev":1,"text":"低下头，慢慢来，无处可躲","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0016","source_rev":1,"text":"我们已经上了这趟车","status":"approved"}
-{"cue_id":"music_5aab0ec5_c0017","source_rev":1,"text":"后退，后退，向前，向前，再往后","status":"approved"}
-{"cue_id":"music_5aab0ec5_c0018","source_rev":1,"text":"再往后","status":"approved"}
-{"cue_id":"music_5aab0ec5_c0019","source_rev":1,"text":"无处可躲","status":"approved"}
-{"cue_id":"music_5aab0ec5_c0020","source_rev":1,"text":"动起来，再回来","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0032","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0033","source_rev":1,"text":"后，后，后，后，后","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0034","source_rev":1,"text":"后，后，后……","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0035","source_rev":1,"text":"别浪费心意，我们就在现场","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0036","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0037","source_rev":1,"text":"从前往后","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0038","source_rev":1,"text":"我要你转过身","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0039","source_rev":1,"text":"动起来","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0040","source_rev":1,"text":"回来","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0021","source_rev":1,"text":"低下头，慢慢来","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0022","source_rev":1,"text":"无处可躲，我们已经上了这趟车","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0023","source_rev":1,"text":"动起来，再回来","status":"approved"}
@@ -553,47 +601,54 @@
 {"cue_id":"music_5aab0ec5_c0026","source_rev":1,"text":"动起来，再回来","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0027","source_rev":1,"text":"低下头，慢慢来","status":"approved"}
 {"cue_id":"music_5aab0ec5_c0028","source_rev":1,"text":"无处可躲，我们已经上了这趟车","status":"approved"}
-{"cue_id":"music_5aab0ec5_c0029","source_rev":1,"text":"无处可躲","status":"approved"}
-{"cue_id":"music_5aab0ec5_c0030","source_rev":1,"text":"无处可躲","status":"approved"}
-{"cue_id":"music_5c288cfb_c0001","source_rev":1,"text":"一腔爱意交给你，你却转眼就忘记","status":"approved"}
-{"cue_id":"music_5c288cfb_c0002","source_rev":1,"text":"那晚见你在别人身旁笑，檐外长街空荡荡，","status":"approved"}
-{"cue_id":"music_5c288cfb_c0003","source_rev":1,"text":"满是雨。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0004","source_rev":1,"text":"一腔爱意交给你，你却转眼就忘记","status":"approved"}
-{"cue_id":"music_5c288cfb_c0005","source_rev":1,"text":"那晚见你在别人身旁笑，檐外长街空荡荡，","status":"approved"}
-{"cue_id":"music_5c288cfb_c0006","source_rev":1,"text":"满是雨。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0007","source_rev":1,"text":"天地一阵旋转，刹那心如刀绞","status":"approved"}
-{"cue_id":"music_5c288cfb_c0008","source_rev":1,"text":"转眼间，这段情随海浪漂向远方。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0009","source_rev":1,"text":"在这个雨夜","status":"approved"}
-{"cue_id":"music_5c288cfb_c0010","source_rev":1,"text":"我依然独坐","status":"approved"}
-{"cue_id":"music_5c288cfb_c0011","source_rev":1,"text":"在这里","status":"approved"}
-{"cue_id":"music_5c288cfb_c0012","source_rev":1,"text":"今晚我仍等你来到我身边，可爱人还是遥远","status":"approved"}
-{"cue_id":"music_5c288cfb_c0013","source_rev":1,"text":"如今我心里反倒平静了","status":"approved"}
-{"cue_id":"music_5c288cfb_c0014","source_rev":1,"text":"一阵浪过，把你带远了","status":"approved"}
-{"cue_id":"music_5c288cfb_c0015","source_rev":1,"text":"那些年月的雨夜里，爱得如痴如醉。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0016","source_rev":1,"text":"你的爱融进雨中，树林也在说再见。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0017","source_rev":1,"text":"那晚见你在别人身旁笑，檐外空荡荡的路上","status":"approved"}
-{"cue_id":"music_5c288cfb_c0018","source_rev":1,"text":"满是雨。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0019","source_rev":1,"text":"雨夜里，我依然独坐","status":"approved"}
-{"cue_id":"music_5c288cfb_c0020","source_rev":1,"text":"在这里","status":"approved"}
-{"cue_id":"music_5c288cfb_c0021","source_rev":1,"text":"愿你今夜来我身边，亲爱的，别再匆匆离去。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0022","source_rev":1,"text":"喂？——喂？亲爱的！","status":"approved"}
-{"cue_id":"music_5c288cfb_c0023","source_rev":1,"text":"我挺好的，很想你。——你想我啊？","status":"approved"}
-{"cue_id":"music_5c288cfb_c0024","source_rev":1,"text":"我爱你","status":"approved"}
-{"cue_id":"music_5c288cfb_c0025","source_rev":1,"text":"我跟在你后面，看到你和一个女孩在一起","status":"approved"}
-{"cue_id":"music_5c288cfb_c0026","source_rev":1,"text":"一个女孩？哪个女孩？","status":"approved"}
-{"cue_id":"music_5c288cfb_c0027","source_rev":1,"text":"就是在雨中与你牵手的女孩，从那天起，我们——","status":"approved"}
-{"cue_id":"music_5c288cfb_c0028","source_rev":1,"text":"你现在回到我身边了？","status":"approved"}
-{"cue_id":"music_5c288cfb_c0029","source_rev":1,"text":"没有","status":"approved"}
-{"cue_id":"music_5c288cfb_c0030","source_rev":1,"text":"爱都给了你，你却转眼","status":"approved"}
-{"cue_id":"music_5c288cfb_c0031","source_rev":1,"text":"忘了","status":"approved"}
-{"cue_id":"music_5c288cfb_c0032","source_rev":1,"text":"满是雨。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0033","source_rev":1,"text":"雨夜里，我依然独坐","status":"approved"}
-{"cue_id":"music_5c288cfb_c0034","source_rev":1,"text":"在这里","status":"approved"}
-{"cue_id":"music_5c288cfb_c0035","source_rev":1,"text":"愿你今夜来我身边，亲爱的，别再匆匆离去。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0036","source_rev":1,"text":"满是雨。","status":"approved"}
-{"cue_id":"music_5c288cfb_c0037","source_rev":1,"text":"雨声里，我依然独坐","status":"approved"}
-{"cue_id":"music_5c288cfb_c0038","source_rev":1,"text":"在这里","status":"approved"}
-{"cue_id":"music_5c288cfb_c0039","source_rev":1,"text":"等你来到我身边","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0041","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0029","source_rev":1,"text":"无处可藏","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0042","source_rev":1,"text":"我们就是部落","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0030","source_rev":1,"text":"无处可藏","status":"approved"}
+{"cue_id":"music_5aab0ec5_c0043","source_rev":1,"text":"我们就在这节奏里","status":"approved"}
+{"cue_id":"music_5c288cfb_c0040","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_5c288cfb_c0001","source_rev":2,"text":"我把一腔深情交给你，你却转眼就忘。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0002","source_rev":2,"text":"那晚看见你和别人欢笑，檐外空街大雨滂沱。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0004","source_rev":2,"text":"我把一腔深情交给你，你却转眼就忘。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0005","source_rev":2,"text":"那晚看见你和别人欢笑，檐外空街大雨滂沱。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0007","source_rev":2,"text":"天地仿佛疯狂旋转，刹那间心如刀绞。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0008","source_rev":2,"text":"一阵怅然，这段情随海浪飘向远方。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0041","source_rev":1,"text":"你的身影如今已和别人远去。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0042","source_rev":1,"text":"你在那边忘掉我的情意，如今我周围只剩荒凉黑夜。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0043","source_rev":1,"text":"我把一腔深情交给你，","status":"approved"}
+{"cue_id":"music_5c288cfb_c0044","source_rev":1,"text":"你却转眼就忘。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0045","source_rev":1,"text":"那晚看见你和别人欢笑，","status":"approved"}
+{"cue_id":"music_5c288cfb_c0046","source_rev":1,"text":"檐外空街大雨滂沱。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0009","source_rev":2,"text":"雨夜里，","status":"approved"}
+{"cue_id":"music_5c288cfb_c0010","source_rev":2,"text":"我依然独坐在这里，","status":"approved"}
+{"cue_id":"music_5c288cfb_c0047","source_rev":1,"text":"等你今夜来到我身旁，","status":"approved"}
+{"cue_id":"music_5c288cfb_c0048","source_rev":1,"text":"亲爱的，别再匆匆远去。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0013","source_rev":2,"text":"如今来到我这里，心中竟如此平静。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0014","source_rev":2,"text":"浪花涌过，把你带向远方。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0015","source_rev":2,"text":"那些雨夜随着岁月归来，爱得如痴如狂。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0016","source_rev":2,"text":"你的爱融进雨中，还没来得及说声再见。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0049","source_rev":1,"text":"我把一腔深情交给你，你却转眼就忘；那晚看见你和别人欢笑，檐外空街大雨滂沱。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0019","source_rev":2,"text":"雨夜里，我依然独坐在这里。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0021","source_rev":2,"text":"等你今夜来到我身旁，亲爱的，别再匆匆远去。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0050","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_5c288cfb_c0051","source_rev":1,"text":"喂？——喂，亲爱的！你今天好吗？","status":"approved"}
+{"cue_id":"music_5c288cfb_c0023","source_rev":2,"text":"谢谢宝贝！我很好，也很想你。——你想我呀？","status":"approved"}
+{"cue_id":"music_5c288cfb_c0052","source_rev":1,"text":"我也好想你。——那来我身边吧！","status":"approved"}
+{"cue_id":"music_5c288cfb_c0053","source_rev":1,"text":"我好想你，今天下午我一直跟着你，亲爱的。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0025","source_rev":2,"text":"没错！我跟着你，看见你和一个女孩在一起。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0026","source_rev":2,"text":"一个女孩？哪个女孩？","status":"approved"}
+{"cue_id":"music_5c288cfb_c0027","source_rev":2,"text":"一个女孩在雨中走着，你和她牵着手，还亲了她。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0054","source_rev":1,"text":"可是……我没有！——你现在又回到我身边了？","status":"approved"}
+{"cue_id":"music_5c288cfb_c0055","source_rev":1,"text":"不……你！我再也不想见到你了，永远不想！","status":"approved"}
+{"cue_id":"music_5c288cfb_c0056","source_rev":1,"text":"我们分手吧！再见。——可是我还……喂，亲爱的！","status":"approved"}
+{"cue_id":"music_5c288cfb_c0057","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_5c288cfb_c0033","source_rev":2,"text":"雨夜里，我依然独坐在这里。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0035","source_rev":2,"text":"等你今夜来到我身旁，亲爱的，别再匆匆远去。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0058","source_rev":1,"text":"我把一腔深情交给你，你却转眼就忘。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0059","source_rev":1,"text":"那晚看见你和别人欢笑，","status":"approved"}
+{"cue_id":"music_5c288cfb_c0060","source_rev":1,"text":"檐外空街大雨滂沱。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0037","source_rev":2,"text":"雨夜里，我依然独坐在这里。","status":"approved"}
+{"cue_id":"music_5c288cfb_c0039","source_rev":2,"text":"等你来到我身边。","status":"approved"}
 {"cue_id":"music_632681d9_c0001","source_rev":1,"text":"你的归属就在野花丛中","status":"approved"}
 {"cue_id":"music_632681d9_c0002","source_rev":1,"text":"你的归属就在海上的船中","status":"approved"}
 {"cue_id":"music_632681d9_c0003","source_rev":1,"text":"扬帆远航，消磨时光","status":"approved"}
@@ -606,6 +661,7 @@
 {"cue_id":"music_632681d9_c0010","source_rev":1,"text":"你的归属就在海上的船中","status":"approved"}
 {"cue_id":"music_632681d9_c0011","source_rev":1,"text":"你该与爱人挽臂同行","status":"approved"}
 {"cue_id":"music_632681d9_c0012","source_rev":1,"text":"自由之地 便是你的归属","status":"approved"}
+{"cue_id":"music_632681d9_c0022","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_632681d9_c0013","source_rev":1,"text":"一路远行 途中寻找爱侣","status":"approved"}
 {"cue_id":"music_632681d9_c0014","source_rev":1,"text":"自由狂奔 聆听内心渴求","status":"approved"}
 {"cue_id":"music_632681d9_c0015","source_rev":1,"text":"你应得到最好的保护","status":"approved"}
@@ -653,94 +709,105 @@
 {"cue_id":"music_6b43ba7d_c0036","source_rev":1,"text":"你知道爱是什么感觉吗？","status":"approved"}
 {"cue_id":"music_6b43ba7d_c0037","source_rev":1,"text":"你懂得何为爱吗？","status":"approved"}
 {"cue_id":"music_6b43ba7d_c0038","source_rev":1,"text":"了解爱的滋味吗？","status":"approved"}
+{"cue_id":"music_6b43ba7d_c0039","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_70f27662_c0001","source_rev":1,"text":"耶！","status":"approved"}
-{"cue_id":"music_70f27662_c0002","source_rev":1,"text":"啥？","status":"approved"}
-{"cue_id":"music_70f27662_c0003","source_rev":1,"text":"啥？来听听这个","status":"approved"}
-{"cue_id":"music_70f27662_c0004","source_rev":1,"text":"耶！他妈的东区小子们怎么样？","status":"approved"}
-{"cue_id":"music_70f27662_c0005","source_rev":1,"text":"啥？狂克之王！啥？","status":"approved"}
-{"cue_id":"music_70f27662_c0006","source_rev":1,"text":"我们带着新货杀回来了，啥？","status":"approved"}
-{"cue_id":"music_70f27662_c0007","source_rev":1,"text":"耶！带着白金级的作品回来了","status":"approved"}
-{"cue_id":"music_70f27662_c0008","source_rev":1,"text":"这不代表我们不变 黑鬼","status":"approved"}
-{"cue_id":"music_70f27662_c0009","source_rev":1,"text":"什么？我们他妈就是王者 耶！","status":"approved"}
-{"cue_id":"music_70f27662_c0010","source_rev":1,"text":"我们他妈永远都这么嗨","status":"approved"}
-{"cue_id":"music_70f27662_c0011","source_rev":1,"text":"什么？现在咱们聊聊一些老黑鬼","status":"approved"}
-{"cue_id":"music_70f27662_c0012","source_rev":1,"text":"耶！你进夜店 那帮黑鬼就想动手","status":"approved"}
-{"cue_id":"music_70f27662_c0013","source_rev":1,"text":"你走到他们面前，他们能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0014","source_rev":1,"text":"妈的！你要进夜店 那些骚货正闹腾","status":"approved"}
-{"cue_id":"music_70f27662_c0015","source_rev":1,"text":"你走到那些骚货面前 她们会怎样？","status":"approved"}
-{"cue_id":"music_70f27662_c0016","source_rev":1,"text":"能怎么着？妈的！能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0017","source_rev":1,"text":"她们能怎么着？屁都不敢！能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0018","source_rev":1,"text":"能怎么着？能怎么着？妈的！","status":"approved"}
-{"cue_id":"music_70f27662_c0019","source_rev":1,"text":"能怎么着？妈的！能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0020","source_rev":1,"text":"妈的！操蛋黑鬼 怎么了？","status":"approved"}
-{"cue_id":"music_70f27662_c0021","source_rev":1,"text":"得 现在你醒了 把你嘴里那些屁话全咽回去","status":"approved"}
-{"cue_id":"music_70f27662_c0022","source_rev":1,"text":"去挣钱吧 操 操蛋黑鬼 怎么了？","status":"approved"}
-{"cue_id":"music_70f27662_c0023","source_rev":1,"text":"得 现在你醒了 把你嘴里那些屁话全咽回去","status":"approved"}
-{"cue_id":"music_70f27662_c0024","source_rev":1,"text":"去挣钱吧 操 你带着你妈来夜店算什么东西","status":"approved"}
-{"cue_id":"music_70f27662_c0025","source_rev":1,"text":"他妈的帮派 我们他妈不在乎 骚货","status":"approved"}
-{"cue_id":"music_70f27662_c0026","source_rev":1,"text":"现在的骚货跟婊子一样 你带着你妈来夜店算什么东西","status":"approved"}
-{"cue_id":"music_70f27662_c0027","source_rev":1,"text":"他妈的帮派 我们他妈不在乎 骚货","status":"approved"}
-{"cue_id":"music_70f27662_c0028","source_rev":1,"text":"现在的骚货跟婊子一样 东边有些黑鬼 人多势众","status":"approved"}
-{"cue_id":"music_70f27662_c0029","source_rev":1,"text":"在场子里 他们一上头 黑鬼 就让我瞎吹","status":"approved"}
-{"cue_id":"music_70f27662_c0030","source_rev":1,"text":"屁话 西边有些黑鬼 在场子里人多势众","status":"approved"}
-{"cue_id":"music_70f27662_c0031","source_rev":1,"text":"他们一上头 黑鬼 就让我开始瞎吹","status":"approved"}
-{"cue_id":"music_70f27662_c0032","source_rev":1,"text":"北边有些黑鬼 在场子里人多势众","status":"approved"}
-{"cue_id":"music_70f27662_c0033","source_rev":1,"text":"他们一上头 黑鬼 就让我开始瞎吹","status":"approved"}
-{"cue_id":"music_70f27662_c0034","source_rev":1,"text":"我在说屁话 南边有些黑鬼 人多势众","status":"approved"}
-{"cue_id":"music_70f27662_c0035","source_rev":1,"text":"在场子里 他们上头了 黑鬼","status":"approved"}
-{"cue_id":"music_70f27662_c0036","source_rev":1,"text":"谁满嘴喷粪就找谁。要是你进了夜店，","status":"approved"}
-{"cue_id":"music_70f27662_c0037","source_rev":1,"text":"黑鬼们想动手 你走到他们面前 他们会怎样","status":"approved"}
-{"cue_id":"music_70f27662_c0038","source_rev":1,"text":"怎么？妈的 你要是跟着进夜店 那些骚货正闹腾","status":"approved"}
-{"cue_id":"music_70f27662_c0039","source_rev":1,"text":"开始闹，你直接走到她们面前，她们能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0040","source_rev":1,"text":"能怎么着？能怎么着？能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0041","source_rev":1,"text":"能怎么着？能怎么着？能怎么着？妈的！他们能","status":"approved"}
-{"cue_id":"music_70f27662_c0042","source_rev":1,"text":"能怎么着？屁都不敢！我脑子里正","status":"approved"}
-{"cue_id":"music_70f27662_c0043","source_rev":1,"text":"扛着太多痛，我快炸了，炸完再一个个找人算账","status":"approved"}
-{"cue_id":"music_70f27662_c0044","source_rev":1,"text":"没事，小妹妹，别慌。我早会","status":"approved"}
-{"cue_id":"music_70f27662_c0045","source_rev":1,"text":"黑鬼 不碰我胳膊 我不跟我的……开玩笑","status":"approved"}
-{"cue_id":"music_70f27662_c0046","source_rev":1,"text":"这种事是来真的","status":"approved"}
-{"cue_id":"music_70f27662_c0047","source_rev":1,"text":"我能让你比海豹突击队员憋气还久","status":"approved"}
-{"cue_id":"music_70f27662_c0048","source_rev":1,"text":"那几记肘击，直接把你打成过去式","status":"approved"}
-{"cue_id":"music_70f27662_c0049","source_rev":1,"text":"打得你连屌和屁股都分不清","status":"approved"}
-{"cue_id":"music_70f27662_c0050","source_rev":1,"text":"我跟我的黑哥们掷骰子 什么？","status":"approved"}
-{"cue_id":"music_70f27662_c0051","source_rev":1,"text":"跟我的黑哥们一起扛 你他妈觉得我会怎么想","status":"approved"}
-{"cue_id":"music_70f27662_c0052","source_rev":1,"text":"把你揍变形？那帮爱眼红的混账只配躺进封死的棺材","status":"approved"}
-{"cue_id":"music_70f27662_c0053","source_rev":1,"text":"有些混街头的是真汉子，你们不过是一群怂货","status":"approved"}
-{"cue_id":"music_70f27662_c0054","source_rev":1,"text":"你跟谁说话呢 婊子？你想干嘛 骚货？","status":"approved"}
-{"cue_id":"music_70f27662_c0055","source_rev":1,"text":"明摆着你屁都不敢干","status":"approved"}
-{"cue_id":"music_70f27662_c0056","source_rev":1,"text":"小斯克拉皮 是王子，谁的气我都不受","status":"approved"}
-{"cue_id":"music_70f27662_c0057","source_rev":1,"text":"我是个闷声不响的黑鬼 去他妈的当怂包","status":"approved"}
-{"cue_id":"music_70f27662_c0058","source_rev":1,"text":"你进夜店 要是那帮黑鬼想动手 当你……","status":"approved"}
-{"cue_id":"music_70f27662_c0059","source_rev":1,"text":"直接走到他们面前，他们能怎么着？妈的！","status":"approved"}
-{"cue_id":"music_70f27662_c0060","source_rev":1,"text":"你进夜店 要是那些骚货闹起来 当你……","status":"approved"}
-{"cue_id":"music_70f27662_c0061","source_rev":1,"text":"走到那些骚货面前 她们会怎样 妈的？","status":"approved"}
-{"cue_id":"music_70f27662_c0062","source_rev":1,"text":"能怎么着？她们能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0063","source_rev":1,"text":"能怎么着？能怎么着？能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0064","source_rev":1,"text":"能怎么着？能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0065","source_rev":1,"text":"耶 我在这他妈的俱乐部里四处张望","status":"approved"}
-{"cue_id":"music_70f27662_c0066","source_rev":1,"text":"什么？那黑鬼还他妈往这边瞟 还有那破事","status":"approved"}
-{"cue_id":"music_70f27662_c0067","source_rev":1,"text":"说这说那 觉得我们得搞点他妈的正……","status":"approved"}
-{"cue_id":"music_70f27662_c0068","source_rev":1,"text":"这地方正他妈热闹","status":"approved"}
-{"cue_id":"music_70f27662_c0069","source_rev":1,"text":"耶","status":"approved"}
-{"cue_id":"music_70f27662_c0070","source_rev":1,"text":"我们他妈就是这么干的 怎么样？","status":"approved"}
-{"cue_id":"music_70f27662_c0071","source_rev":1,"text":"我们走过去 找那帮混蛋黑鬼","status":"approved"}
-{"cue_id":"music_70f27662_c0072","source_rev":1,"text":"对，就这么跟他们说","status":"approved"}
-{"cue_id":"music_70f27662_c0073","source_rev":1,"text":"这些婊子都在放嘴炮 这些婊子都在放嘴炮","status":"approved"}
-{"cue_id":"music_70f27662_c0074","source_rev":1,"text":"这些婊子都在放嘴炮 所以我们","status":"approved"}
-{"cue_id":"music_70f27662_c0075","source_rev":1,"text":"打爆你的头 只有婊子才放嘴炮","status":"approved"}
-{"cue_id":"music_70f27662_c0076","source_rev":1,"text":"只有婊子才放嘴炮 只有婊子才放嘴炮","status":"approved"}
-{"cue_id":"music_70f27662_c0077","source_rev":1,"text":"所以我们才把你揍翻","status":"approved"}
-{"cue_id":"music_70f27662_c0078","source_rev":1,"text":"我们真性情的黑哥们 都小心点","status":"approved"}
-{"cue_id":"music_70f27662_c0079","source_rev":1,"text":"我们真性情的黑哥们 都小心点","status":"approved"}
-{"cue_id":"music_70f27662_c0080","source_rev":1,"text":"我们真性情的黑哥们 都小心点","status":"approved"}
-{"cue_id":"music_70f27662_c0081","source_rev":1,"text":"我们真性情的黑哥们 都小心点","status":"approved"}
-{"cue_id":"music_70f27662_c0082","source_rev":1,"text":"你进夜店 要是那帮黑鬼想动手","status":"approved"}
-{"cue_id":"music_70f27662_c0083","source_rev":1,"text":"你走到他们面前，他们能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0084","source_rev":1,"text":"屁都不敢。你进夜店，要是那帮女人闹起来","status":"approved"}
-{"cue_id":"music_70f27662_c0085","source_rev":1,"text":"你直接走到她们面前，她们能怎么着？屁都不敢！","status":"approved"}
-{"cue_id":"music_70f27662_c0086","source_rev":1,"text":"怎么着？妈的！能怎么着？能怎么着？妈的！他们能","status":"approved"}
-{"cue_id":"music_70f27662_c0087","source_rev":1,"text":"怎么着？妈的！能怎么着？妈的！能怎么着？","status":"approved"}
-{"cue_id":"music_70f27662_c0088","source_rev":1,"text":"妈的！能怎么着？妈的！","status":"approved"}
+{"cue_id":"music_70f27662_c0002","source_rev":1,"text":"什么？","status":"approved"}
+{"cue_id":"music_70f27662_c0003","source_rev":2,"text":"来听听这个，对吧？（耶）","status":"approved"}
+{"cue_id":"music_70f27662_c0004","source_rev":2,"text":"Lil Jon 和他妈的东区小子们（什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0005","source_rev":2,"text":"狂克之王（什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0006","source_rev":2,"text":"带着新货杀回来了（什么？耶）","status":"approved"}
+{"cue_id":"music_70f27662_c0007","source_rev":2,"text":"我们这张专辑已经卖到白金了（什么，什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0008","source_rev":2,"text":"这不代表我们变了，黑鬼（什么？耶）","status":"approved"}
+{"cue_id":"music_70f27662_c0009","source_rev":2,"text":"我们他妈就是狂克之王（什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0010","source_rev":2,"text":"我们他妈永远都这么嗨（什么，什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0011","source_rev":2,"text":"现在再来说说另外那帮黑鬼（什么？耶）","status":"approved"}
+{"cue_id":"music_70f27662_c0012","source_rev":2,"text":"你要是进了夜店，那帮黑鬼想找茬","status":"approved"}
+{"cue_id":"music_70f27662_c0013","source_rev":2,"text":"你走到他们面前，他们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0014","source_rev":2,"text":"你要是进了夜店，那些骚货开始闹腾","status":"approved"}
+{"cue_id":"music_70f27662_c0015","source_rev":2,"text":"你走到那些骚货面前，她们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0016","source_rev":2,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0017","source_rev":2,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0018","source_rev":2,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0019","source_rev":2,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0020","source_rev":2,"text":"操蛋黑鬼，怎么了？","status":"approved"}
+{"cue_id":"music_70f27662_c0021","source_rev":2,"text":"得了吧，你不敢炸刺，满嘴喷粪只会让你挨揍。","status":"approved"}
+{"cue_id":"music_70f27662_c0022","source_rev":2,"text":"操蛋黑鬼，怎么了？","status":"approved"}
+{"cue_id":"music_70f27662_c0023","source_rev":2,"text":"得了吧，你不敢炸刺，满嘴喷粪只会让你挨揍。","status":"approved"}
+{"cue_id":"music_70f27662_c0089","source_rev":1,"text":"你带着你那帮狐朋狗友进了夜店；我们他妈不在乎，骚货，你们一群怂货跟娘们似的。","status":"approved"}
+{"cue_id":"music_70f27662_c0090","source_rev":1,"text":"你带着你那帮狐朋狗友进了夜店；我们他妈不在乎，骚货，你们一群怂货跟娘们似的。","status":"approved"}
+{"cue_id":"music_70f27662_c0028","source_rev":2,"text":"东区那帮黑鬼都聚在这场子里（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0029","source_rev":2,"text":"谁敢满嘴喷粪，他们就找谁（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0030","source_rev":2,"text":"西区那帮黑鬼都聚在这场子里（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0031","source_rev":2,"text":"谁敢满嘴喷粪，他们就找谁（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0032","source_rev":2,"text":"北区那帮黑鬼都聚在这场子里（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0033","source_rev":2,"text":"谁敢满嘴喷粪，他们就找谁（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0034","source_rev":2,"text":"我就在说这屁话；南区那帮黑鬼都聚在这场子里（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0035","source_rev":2,"text":"谁敢满嘴喷粪，他们就找谁（什么？怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0036","source_rev":2,"text":"你要是进了夜店，那帮黑鬼想找茬","status":"approved"}
+{"cue_id":"music_70f27662_c0037","source_rev":2,"text":"你走到他们面前，他们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0038","source_rev":2,"text":"你要是进了夜店，那些骚货开始闹腾","status":"approved"}
+{"cue_id":"music_70f27662_c0039","source_rev":2,"text":"你走到那些骚货面前，她们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0091","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0092","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0093","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0094","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0095","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0096","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0097","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0098","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0043","source_rev":2,"text":"我脑子承受了太多痛苦，快要炸了，先炸完再一个个记下名字。","status":"approved"}
+{"cue_id":"music_70f27662_c0044","source_rev":2,"text":"不过没事，小妹妹，别慌，我学会了不用动拳也能把人揍出内伤。","status":"approved"}
+{"cue_id":"music_70f27662_c0045","source_rev":2,"text":"我跟这帮混蛋不闹着玩，因为这事是来真的。","status":"approved"}
+{"cue_id":"music_70f27662_c0046","source_rev":2,"text":"能让你憋气比海豹突击队员还久。","status":"approved"}
+{"cue_id":"music_70f27662_c0047","source_rev":2,"text":"那几记肘击直接把你打进过去式。","status":"approved"}
+{"cue_id":"music_70f27662_c0048","source_rev":2,"text":"打得你连屌和屁股都分不清。","status":"approved"}
+{"cue_id":"music_70f27662_c0049","source_rev":2,"text":"我跟我的黑哥们一起挥肘子，一起玩女人（什么？什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0050","source_rev":2,"text":"你他妈觉得我会怎么想把你揍变形这件事？（耶）","status":"approved"}
+{"cue_id":"music_70f27662_c0051","source_rev":2,"text":"那帮眼红的混蛋只配躺进封死的棺材。","status":"approved"}
+{"cue_id":"music_70f27662_c0052","source_rev":2,"text":"有些混街头的是真汉子，剩下的全是一群怂货。","status":"approved"}
+{"cue_id":"music_70f27662_c0054","source_rev":2,"text":"你跟谁说话呢，婊子？你想干嘛，骚货？","status":"approved"}
+{"cue_id":"music_70f27662_c0055","source_rev":1,"text":"明摆着你屁都不敢干。","status":"approved"}
+{"cue_id":"music_70f27662_c0056","source_rev":2,"text":"Lil Scrappy 是王子，谁的气我都不受。","status":"approved"}
+{"cue_id":"music_70f27662_c0057","source_rev":2,"text":"我是个闷声不响的狂克黑鬼，去他妈的当怂包。","status":"approved"}
+{"cue_id":"music_70f27662_c0058","source_rev":2,"text":"你要是进了夜店 那帮黑鬼想找茬","status":"approved"}
+{"cue_id":"music_70f27662_c0059","source_rev":2,"text":"你走到他们面前 他们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0060","source_rev":2,"text":"你要是进了夜店 那些骚货开始闹腾","status":"approved"}
+{"cue_id":"music_70f27662_c0061","source_rev":2,"text":"你走到那些骚货面前 她们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0099","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0100","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0101","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0102","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0103","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0104","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0064","source_rev":2,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0105","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0065","source_rev":2,"text":"妈的，耶，我在这他妈的夜店里四处张望（什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0066","source_rev":2,"text":"那帮黑鬼还他妈往这边瞟，往这边看着还叨叨。","status":"approved"}
+{"cue_id":"music_70f27662_c0106","source_rev":1,"text":"看来得在这鬼地方好好他妈的整顿一下了。","status":"approved"}
+{"cue_id":"music_70f27662_c0069","source_rev":1,"text":"耶！","status":"approved"}
+{"cue_id":"music_70f27662_c0070","source_rev":2,"text":"我们他妈就这么干（怎么了？）","status":"approved"}
+{"cue_id":"music_70f27662_c0071","source_rev":2,"text":"我们走过去找那帮混蛋黑鬼（耶）","status":"approved"}
+{"cue_id":"music_70f27662_c0072","source_rev":2,"text":"就这么跟他们说。","status":"approved"}
+{"cue_id":"music_70f27662_c0073","source_rev":2,"text":"只有婊子才放嘴炮（什么？）——只有婊子才放嘴炮（什么？）——只有婊子才放嘴炮，所以我们才揍翻你。","status":"approved"}
+{"cue_id":"music_70f27662_c0074","source_rev":2,"text":"只有婊子才放嘴炮（什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0075","source_rev":2,"text":"只有婊子才放嘴炮（什么？）——只有婊子才放嘴炮，所以我们才揍翻你（耶）。","status":"approved"}
+{"cue_id":"music_70f27662_c0076","source_rev":2,"text":"只有婊子才放嘴炮（什么？）——只有婊子才放嘴炮（什么？）","status":"approved"}
+{"cue_id":"music_70f27662_c0077","source_rev":2,"text":"只有婊子才放嘴炮，所以我们才揍翻你。","status":"approved"}
+{"cue_id":"music_70f27662_c0078","source_rev":2,"text":"我们是真汉子，你们是骚货（什么？你们这些骚货）","status":"approved"}
+{"cue_id":"music_70f27662_c0079","source_rev":2,"text":"我们是真汉子，你们是骚货（什么？你们这些骚货）","status":"approved"}
+{"cue_id":"music_70f27662_c0080","source_rev":2,"text":"我们是真汉子，你们是骚货（什么？你们这些骚货）","status":"approved"}
+{"cue_id":"music_70f27662_c0081","source_rev":2,"text":"我们是真汉子，你们是骚货（什么？你们这些骚货）","status":"approved"}
+{"cue_id":"music_70f27662_c0082","source_rev":2,"text":"你要是进了夜店，那帮黑鬼想找茬","status":"approved"}
+{"cue_id":"music_70f27662_c0083","source_rev":2,"text":"你走到他们面前，他们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0084","source_rev":2,"text":"你要是进了夜店，那些骚货开始闹腾","status":"approved"}
+{"cue_id":"music_70f27662_c0085","source_rev":2,"text":"你走到那些骚货面前，她们能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0107","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0108","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0109","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0110","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0111","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0112","source_rev":1,"text":"能怎么着？（屁都不敢！）","status":"approved"}
+{"cue_id":"music_70f27662_c0088","source_rev":2,"text":"能怎么着？（屁都不敢！）","status":"approved"}
 {"cue_id":"music_80355214_c0001","source_rev":1,"text":"我想要知道","status":"approved"}
 {"cue_id":"music_80355214_c0002","source_rev":1,"text":"你在想些什么","status":"approved"}
 {"cue_id":"music_80355214_c0003","source_rev":1,"text":"有些东西你永远无法隐藏","status":"approved"}
@@ -783,6 +850,7 @@
 {"cue_id":"music_80355214_c0040","source_rev":1,"text":"毁灭——哈，纯粹的能量","status":"approved"}
 {"cue_id":"music_80355214_c0041","source_rev":1,"text":"毁灭——哈，纯粹的能量","status":"approved"}
 {"cue_id":"music_80355214_c0042","source_rev":1,"text":"毁灭——哈，纯粹的能量","status":"approved"}
+{"cue_id":"music_80355214_c0055","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_80355214_c0043","source_rev":1,"text":"我想要知道","status":"approved"}
 {"cue_id":"music_80355214_c0044","source_rev":1,"text":"你在想些什么","status":"approved"}
 {"cue_id":"music_80355214_c0045","source_rev":1,"text":"有些东西你永远无法隐藏","status":"approved"}
@@ -842,8 +910,7 @@
 {"cue_id":"music_82e0c959_c0045","source_rev":1,"text":"我穿着白T恤贩毒","status":"approved"}
 {"cue_id":"music_82e0c959_c0046","source_rev":1,"text":"可可兄弟 和自家兄弟，都穿白 T 恤。","status":"approved"}
 {"cue_id":"music_82e0c959_c0047","source_rev":1,"text":"黑鬼以为我栽了 可我的钱越堆越高","status":"approved"}
-{"cue_id":"music_82e0c959_c0048","source_rev":1,"text":"想挑衅的话","status":"approved"}
-{"cue_id":"music_82e0c959_c0049","source_rev":1,"text":"兄弟，看看我这一沓沓钞票","status":"approved"}
+{"cue_id":"music_82e0c959_c0048","source_rev":2,"text":"想挑衅的话兄弟，看看我这一沓沓钞票","status":"approved"}
 {"cue_id":"music_82e0c959_c0050","source_rev":1,"text":"贫民窟匪帮 白T让条子恨得慌","status":"approved"}
 {"cue_id":"music_82e0c959_c0051","source_rev":1,"text":"街头有点名气 妹子们追着你跑","status":"approved"}
 {"cue_id":"music_82e0c959_c0052","source_rev":1,"text":"像八十年代的可卡因 占领了整条街","status":"approved"}
@@ -852,7 +919,7 @@
 {"cue_id":"music_82e0c959_c0055","source_rev":1,"text":"嗨到不行 还穿着我的白T","status":"approved"}
 {"cue_id":"music_82e0c959_c0056","source_rev":1,"text":"牛仔裤口袋里塞满钞票，女孩们都喜欢我","status":"approved"}
 {"cue_id":"music_82e0c959_c0057","source_rev":1,"text":"有人想模仿","status":"approved"}
-{"cue_id":"music_82e0c959_c0058","source_rev":1,"text":"……有钱了，宝贝，联邦探员想起诉我。","status":"approved"}
+{"cue_id":"music_82e0c959_c0058","source_rev":2,"text":"我有钱了，宝贝，联邦探员想起诉我。","status":"approved"}
 {"cue_id":"music_82e0c959_c0059","source_rev":1,"text":"对！穿着我的白 T 恤。","status":"approved"}
 {"cue_id":"music_82e0c959_c0060","source_rev":1,"text":"对！穿着我的白 T 恤。","status":"approved"}
 {"cue_id":"music_82e0c959_c0061","source_rev":1,"text":"对！穿着我的白 T 恤。","status":"approved"}
@@ -937,156 +1004,114 @@
 {"cue_id":"music_85a02dcf_c0071","source_rev":1,"text":"或再次让你失望","status":"approved"}
 {"cue_id":"music_85a02dcf_c0072","source_rev":1,"text":"你的朋友们是否卑劣肮脏","status":"approved"}
 {"cue_id":"music_85a02dcf_c0073","source_rev":1,"text":"你的朋友们怎样","status":"approved"}
-{"cue_id":"music_864b9094_c0001","source_rev":1,"text":"耶耶耶。祈祷吧，直到你了解他。","status":"approved"}
-{"cue_id":"music_864b9094_c0002","source_rev":1,"text":"我放松着呢，宝贝，接下来轮到布布了。","status":"approved"}
-{"cue_id":"music_864b9094_c0003","source_rev":1,"text":"我放松着呢，宝贝，接下来轮到布布了。","status":"approved"}
-{"cue_id":"music_864b9094_c0004","source_rev":1,"text":"钱在哪儿 黑鬼 钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0005","source_rev":1,"text":"钱在哪儿 黑鬼 钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0006","source_rev":1,"text":"钱在哪儿 黑鬼 钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0007","source_rev":1,"text":"钱在哪儿 黑鬼 钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0008","source_rev":1,"text":"让我来说说这个叫 布布 的女人。","status":"approved"}
-{"cue_id":"music_864b9094_c0009","source_rev":1,"text":"你没听说过布布能干出什么事来吗？","status":"approved"}
+{"cue_id":"music_864b9094_c0001","source_rev":2,"text":"耶，耶，耶。","status":"approved"}
+{"cue_id":"music_864b9094_c0002","source_rev":2,"text":"我放松着呢，宝贝，接下来轮到布布了。","status":"approved"}
+{"cue_id":"music_864b9094_c0003","source_rev":2,"text":"我放松着呢，宝贝，接下来轮到布布了。","status":"approved"}
+{"cue_id":"music_864b9094_c0004","source_rev":1,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0005","source_rev":1,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0006","source_rev":1,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0007","source_rev":1,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0008","source_rev":2,"text":"让我来说说这个叫布布的女人。","status":"approved"}
+{"cue_id":"music_864b9094_c0009","source_rev":2,"text":"你没听说过布布小姐能干出什么事来吗？（听过）","status":"approved"}
 {"cue_id":"music_864b9094_c0010","source_rev":1,"text":"把你脑子拧成一团，像牙买加人的脏辫。","status":"approved"}
-{"cue_id":"music_864b9094_c0011","source_rev":1,"text":"维密内衣、烛光，还有撒满床的花瓣。","status":"approved"}
-{"cue_id":"music_864b9094_c0012","source_rev":1,"text":"猛抽大麻，满脑子想着下一步该干嘛。","status":"approved"}
-{"cue_id":"music_864b9094_c0013","source_rev":1,"text":"我拿一美元跟你赌，","status":"approved"}
-{"cue_id":"music_864b9094_c0014","source_rev":1,"text":"让你直喊：百元大钞在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0015","source_rev":1,"text":"把钱掏出来，别磨蹭，宝贝，还能怎么样？","status":"approved"}
-{"cue_id":"music_864b9094_c0016","source_rev":1,"text":"有多少黑鬼有机会待在妞堆里","status":"approved"}
-{"cue_id":"music_864b9094_c0017","source_rev":1,"text":"绝不会走，因为我的手段太老练了。","status":"approved"}
-{"cue_id":"music_864b9094_c0018","source_rev":1,"text":"布布盯着所有进账 黑鬼们是我后盾","status":"approved"}
-{"cue_id":"music_864b9094_c0019","source_rev":1,"text":"你看上我什么 黑鬼？轩尼诗才是我该小口喝的","status":"approved"}
-{"cue_id":"music_864b9094_c0020","source_rev":1,"text":"轩尼诗，冲你笑嘻嘻，打你钞票的主意。","status":"approved"}
-{"cue_id":"music_864b9094_c0021","source_rev":1,"text":"说我把你耍得团团转，怎么还呼我？我不接","status":"approved"}
-{"cue_id":"music_864b9094_c0022","source_rev":1,"text":"电话，是因为来电显示上就是你。","status":"approved"}
-{"cue_id":"music_864b9094_c0023","source_rev":1,"text":"可以说我有点疯 可去他妈的穷日子","status":"approved"}
-{"cue_id":"music_864b9094_c0024","source_rev":1,"text":"天天受穷，女人也得搞钱。","status":"approved"}
-{"cue_id":"music_864b9094_c0025","source_rev":1,"text":"那钱在哪儿 黑鬼？那钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0026","source_rev":1,"text":"那钱在哪儿 黑鬼？那钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0027","source_rev":1,"text":"那钱在哪儿 黑鬼？那钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0028","source_rev":1,"text":"那钱在哪儿 黑鬼？那钱在哪儿？","status":"approved"}
-{"cue_id":"music_864b9094_c0029","source_rev":1,"text":"赢钞票进 黑鬼赢钞票进 赢钞票进 你能赢","status":"approved"}
-{"cue_id":"music_864b9094_c0030","source_rev":1,"text":"一块钱。钱在哪呢，你能赢一块钱。钱在哪呢，你——","status":"approved"}
-{"cue_id":"music_864b9094_c0031","source_rev":1,"text":"能赢一块钱。钱在哪呢，你能赢一块钱。真让人惊讶，","status":"approved"}
-{"cue_id":"music_864b9094_c0032","source_rev":1,"text":"这些婊子怎么跟连撒尿瓦罐都没有的黑鬼生孩子","status":"approved"}
-{"cue_id":"music_864b9094_c0033","source_rev":1,"text":"或者没钱给她 搞他妈什么？","status":"approved"}
-{"cue_id":"music_864b9094_c0034","source_rev":1,"text":"你们这些骚货为什么想那样活？","status":"approved"}
+{"cue_id":"music_864b9094_c0011","source_rev":2,"text":"维密内衣、烛光，还有撒满床的玫瑰花瓣。","status":"approved"}
+{"cue_id":"music_864b9094_c0012","source_rev":2,"text":"猛抽大麻，满脑子想着下一步该干嘛。","status":"approved"}
+{"cue_id":"music_864b9094_c0014","source_rev":2,"text":"我拿一美元跟你赌，你会忍不住喊：百元大钞在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0015","source_rev":2,"text":"把钱掏出来，别磨蹭，宝贝，还能怎么样？","status":"approved"}
+{"cue_id":"music_864b9094_c0016","source_rev":2,"text":"有多少怂货有机会待在妞堆里？（做梦）","status":"approved"}
+{"cue_id":"music_864b9094_c0017","source_rev":2,"text":"他们待不住，因为我的手段太老练了。","status":"approved"}
+{"cue_id":"music_864b9094_c0018","source_rev":2,"text":"布布盯着所有进账，黑鬼们是我后盾。","status":"approved"}
+{"cue_id":"music_864b9094_c0019","source_rev":2,"text":"你看上我什么，黑鬼？轩尼诗才是我该小口喝的。","status":"approved"}
+{"cue_id":"music_864b9094_c0020","source_rev":2,"text":"轩尼诗冲你笑嘻嘻，打你钞票的主意。","status":"approved"}
+{"cue_id":"music_864b9094_c0021","source_rev":2,"text":"说我把你耍得团团转，怎么还呼我？","status":"approved"}
+{"cue_id":"music_864b9094_c0022","source_rev":2,"text":"我不接电话，是因为来电显示上就是你。","status":"approved"}
+{"cue_id":"music_864b9094_c0023","source_rev":2,"text":"可以说我有点疯，可去他妈的穷日子。","status":"approved"}
+{"cue_id":"music_864b9094_c0024","source_rev":2,"text":"女人也得搞钱。","status":"approved"}
+{"cue_id":"music_864b9094_c0025","source_rev":1,"text":"那钱在哪儿，黑鬼？那钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0026","source_rev":1,"text":"那钱在哪儿，黑鬼？那钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0027","source_rev":1,"text":"那钱在哪儿，黑鬼？那钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0028","source_rev":1,"text":"那钱在哪儿，黑鬼？那钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0029","source_rev":2,"text":"我赢钱进了，黑鬼，赢钱进了。——我赢钱进了，黑鬼，赢钱进了。","status":"approved"}
+{"cue_id":"music_864b9094_c0030","source_rev":2,"text":"我赢钱进了，黑鬼，赢钱进了。——我赢钱进了，黑鬼，赢钱进了。","status":"approved"}
+{"cue_id":"music_864b9094_c0083","source_rev":1,"text":"我赢钱进了，黑鬼，赢钱进了。","status":"approved"}
+{"cue_id":"music_864b9094_c0032","source_rev":2,"text":"真让人惊讶，这些婊子怎么跟那种黑鬼生孩子，","status":"approved"}
+{"cue_id":"music_864b9094_c0084","source_rev":1,"text":"连个撒尿的瓦罐都没有，也没钱给她。","status":"approved"}
+{"cue_id":"music_864b9094_c0034","source_rev":2,"text":"搞他妈什么？你们这些骚货为什么想那样活？","status":"approved"}
 {"cue_id":"music_864b9094_c0035","source_rev":1,"text":"我每天他妈的都在想办法搞钱。","status":"approved"}
-{"cue_id":"music_864b9094_c0036","source_rev":1,"text":"绝不当那个看着又惨又穷的操蛋货","status":"approved"}
-{"cue_id":"music_864b9094_c0037","source_rev":1,"text":"没黑鬼敢惹 没大麻可抽","status":"approved"}
+{"cue_id":"music_864b9094_c0036","source_rev":1,"text":"绝不当那个看着又惨又穷的操蛋货，","status":"approved"}
+{"cue_id":"music_864b9094_c0037","source_rev":1,"text":"没黑鬼敢惹，没大麻可抽。","status":"approved"}
 {"cue_id":"music_864b9094_c0038","source_rev":1,"text":"苦日子让我抱怨，聊天混日子。","status":"approved"}
 {"cue_id":"music_864b9094_c0039","source_rev":1,"text":"搭上个小王子，我又重操旧业。","status":"approved"}
-{"cue_id":"music_864b9094_c0040","source_rev":1,"text":"琢磨着怎么把你搞到手 老兄","status":"approved"}
-{"cue_id":"music_864b9094_c0041","source_rev":1,"text":"妈的，希望你明白，钱就是这么骗来的。","status":"approved"}
+{"cue_id":"music_864b9094_c0040","source_rev":1,"text":"琢磨着怎么把你搞到手，老兄。","status":"approved"}
+{"cue_id":"music_864b9094_c0041","source_rev":1,"text":"妈的，希望你明白：钱就是这么骗来的。","status":"approved"}
 {"cue_id":"music_864b9094_c0042","source_rev":1,"text":"我们在纽约和洛杉矶逍遥。","status":"approved"}
-{"cue_id":"music_864b9094_c0043","source_rev":1,"text":"一切都好。我边抽边找茬。","status":"approved"}
+{"cue_id":"music_864b9094_c0043","source_rev":1,"text":"一切都好，我边抽边找茬。","status":"approved"}
 {"cue_id":"music_864b9094_c0044","source_rev":1,"text":"说来我也不愿意，可我知道你在眼红我。","status":"approved"}
 {"cue_id":"music_864b9094_c0045","source_rev":1,"text":"你看着我笑，心里却在眼红我。","status":"approved"}
-{"cue_id":"music_864b9094_c0046","source_rev":1,"text":"算了 去他的 我不往心里去","status":"approved"}
+{"cue_id":"music_864b9094_c0046","source_rev":1,"text":"算了，去他的，我不往心里去。","status":"approved"}
 {"cue_id":"music_864b9094_c0047","source_rev":1,"text":"我只顾赚钱，咱们迟早还会碰面，所以","status":"approved"}
-{"cue_id":"music_864b9094_c0048","source_rev":1,"text":"我没上头 钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0049","source_rev":1,"text":"钱在哪儿？钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0050","source_rev":1,"text":"钱在哪儿？钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0051","source_rev":1,"text":"钱在哪儿？钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0052","source_rev":1,"text":"钱在哪儿？钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0053","source_rev":1,"text":"钱在哪儿？钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0054","source_rev":1,"text":"钱在哪儿？钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0055","source_rev":1,"text":"钱在哪呢？","status":"approved"}
-{"cue_id":"music_864b9094_c0056","source_rev":1,"text":"钱，钱……我的事都在掌控中，身上戴着","status":"approved"}
-{"cue_id":"music_864b9094_c0057","source_rev":1,"text":"钻石和黄金，玩家们都涌进我的灵魂，我连续开着","status":"approved"}
-{"cue_id":"music_864b9094_c0058","source_rev":1,"text":"一辆接一辆，坐在奔驰V里。","status":"approved"}
-{"cue_id":"music_864b9094_c0059","source_rev":1,"text":"我混Z区 这些骚货早就等着见我","status":"approved"}
-{"cue_id":"music_864b9094_c0060","source_rev":1,"text":"希望这婊子带着我的基因 起码得是个G才能走","status":"approved"}
-{"cue_id":"music_864b9094_c0061","source_rev":1,"text":"我在物色新人 给我的宫殿添些新骚货","status":"approved"}
-{"cue_id":"music_864b9094_c0062","source_rev":1,"text":"我刚上的那些骚货 酸我酸得跟木槌似的","status":"approved"}
-{"cue_id":"music_864b9094_c0063","source_rev":1,"text":"我一到前门，她们就围上来搂我脖子。","status":"approved"}
+{"cue_id":"music_864b9094_c0048","source_rev":1,"text":"我没上头。钱在哪儿，黑鬼？","status":"approved"}
+{"cue_id":"music_864b9094_c0049","source_rev":2,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0050","source_rev":2,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0051","source_rev":2,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0052","source_rev":2,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0053","source_rev":2,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0054","source_rev":2,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0055","source_rev":1,"text":"钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0085","source_rev":1,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0056","source_rev":2,"text":"我把自己的事牢牢掌控，浑身披金戴银。","status":"approved"}
+{"cue_id":"music_864b9094_c0057","source_rev":2,"text":"玩家们都涌入我的灵魂，一辆辆揽胜排成排。","status":"approved"}
+{"cue_id":"music_864b9094_c0059","source_rev":2,"text":"坐在贵宾席上，这些骚货早就等着见我。","status":"approved"}
+{"cue_id":"music_864b9094_c0060","source_rev":2,"text":"希望这婊子带着我的钱来，少于一千块别想走。","status":"approved"}
+{"cue_id":"music_864b9094_c0061","source_rev":1,"text":"我在物色新人，给我的宫殿添些新骚货。","status":"approved"}
+{"cue_id":"music_864b9094_c0062","source_rev":2,"text":"我刚搭上的那些骚货，嫉妒我嫉妒得要命。","status":"approved"}
+{"cue_id":"music_864b9094_c0063","source_rev":2,"text":"我一进门，她们就盯着我脖子上的金饰看。","status":"approved"}
 {"cue_id":"music_864b9094_c0064","source_rev":1,"text":"我是来捞钱的，一美元也不想分出去。","status":"approved"}
-{"cue_id":"music_864b9094_c0065","source_rev":1,"text":"我戴着劳力士 就在我手腕上 骚货 你们能弄一块吗","status":"approved"}
-{"cue_id":"music_864b9094_c0066","source_rev":1,"text":"这样？有些黑鬼想取代我 有些婊子求着要……","status":"approved"}
-{"cue_id":"music_864b9094_c0067","source_rev":1,"text":"骑我的屌。我势不可挡，果汁会大放光彩，真相","status":"approved"}
-{"cue_id":"music_864b9094_c0068","source_rev":1,"text":"就在我的韵脚里。日子滋润，心情舒坦，我靠","status":"approved"}
-{"cue_id":"music_864b9094_c0069","source_rev":1,"text":"大麻、烈酒和葡萄酒嗨起来。卷起来，折起来，","status":"approved"}
-{"cue_id":"music_864b9094_c0070","source_rev":1,"text":"开瓶 我倒进自己杯里 那些朝九晚五的黑鬼","status":"approved"}
-{"cue_id":"music_864b9094_c0071","source_rev":1,"text":"上班的哥们也在街角待着。我们照样风光，这一局","status":"approved"}
-{"cue_id":"music_864b9094_c0072","source_rev":1,"text":"归我们，我们","status":"approved"}
-{"cue_id":"music_864b9094_c0073","source_rev":1,"text":"出手，我们说了算。做生意，跑遍世界，唯一","status":"approved"}
-{"cue_id":"music_864b9094_c0074","source_rev":1,"text":"我们省下来的是钱 不是胸罩 钱在哪儿 黑鬼？","status":"approved"}
-{"cue_id":"music_864b9094_c0075","source_rev":1,"text":"钱在哪呢？","status":"approved"}
-{"cue_id":"music_864b9094_c0076","source_rev":1,"text":"我赢钱进了 黑鬼赢钱进了","status":"approved"}
-{"cue_id":"music_864b9094_c0077","source_rev":1,"text":"赢钞票进 黑鬼赢钞票进","status":"approved"}
-{"cue_id":"music_864b9094_c0078","source_rev":1,"text":"我赢钱进了 黑鬼赢钱进了","status":"approved"}
+{"cue_id":"music_864b9094_c0065","source_rev":2,"text":"我手腕上戴着劳力士，骚货，你们能弄到一块吗？","status":"approved"}
+{"cue_id":"music_864b9094_c0066","source_rev":2,"text":"有些眼红的想取代我，有些骚货求着贴上来。","status":"approved"}
+{"cue_id":"music_864b9094_c0067","source_rev":2,"text":"我势不可挡，Juice 会大放光彩，真相就在我的韵脚里。","status":"approved"}
+{"cue_id":"music_864b9094_c0068","source_rev":2,"text":"日子滋润，心情舒坦，我抽着大麻、喝着烈酒和葡萄酒嗨起来。","status":"approved"}
+{"cue_id":"music_864b9094_c0086","source_rev":1,"text":"卷起来，折起来，开瓶，我倒进自己杯里。","status":"approved"}
+{"cue_id":"music_864b9094_c0087","source_rev":1,"text":"那些朝九晚五的黑鬼下了班也在街角待着。","status":"approved"}
+{"cue_id":"music_864b9094_c0088","source_rev":1,"text":"我们照样风光，有 Juice 和 Paul，生意我们谈，规矩我们定。","status":"approved"}
+{"cue_id":"music_864b9094_c0073","source_rev":2,"text":"我们像企业家一样四处巡演，","status":"approved"}
+{"cue_id":"music_864b9094_c0089","source_rev":1,"text":"唯一攒下的是钞票，不是打架。","status":"approved"}
+{"cue_id":"music_864b9094_c0090","source_rev":1,"text":"钱在哪儿，黑鬼？钱在哪儿？","status":"approved"}
+{"cue_id":"music_864b9094_c0076","source_rev":1,"text":"我赢钱进了，黑鬼，赢钱进了。","status":"approved"}
+{"cue_id":"music_864b9094_c0077","source_rev":2,"text":"我赢钱进了，黑鬼，赢钱进了。","status":"approved"}
+{"cue_id":"music_864b9094_c0078","source_rev":1,"text":"我赢钱进了，黑鬼，赢钱进了。","status":"approved"}
 {"cue_id":"music_864b9094_c0079","source_rev":1,"text":"哦，哦耶，《催眠》的人在这儿。","status":"approved"}
-{"cue_id":"music_864b9094_c0080","source_rev":1,"text":"你懂的，帮派sta 布布 个人专辑，什么阵仗你清楚，","status":"approved"}
+{"cue_id":"music_864b9094_c0080","source_rev":2,"text":"你懂的，Gangsta Boo 个人专辑，什么阵仗你清楚，","status":"approved"}
 {"cue_id":"music_864b9094_c0081","source_rev":1,"text":"把整个俱乐部都带成匪帮风格。","status":"approved"}
 {"cue_id":"music_864b9094_c0082","source_rev":1,"text":"所以，全热起来了，钱到底在哪？","status":"approved"}
-{"cue_id":"music_87ef26db_c0001","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0002","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0003","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0004","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0005","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0006","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0008","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0009","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0010","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0011","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0012","source_rev":1,"text":"[无词人声]","status":"approved"}
-{"cue_id":"music_87ef26db_c0013","source_rev":1,"text":"她们在你那儿玩 Kaletheka，瓦迪布萨 瓦迪布萨","status":"approved"}
-{"cue_id":"music_87ef26db_c0014","source_rev":1,"text":"我","status":"approved"}
-{"cue_id":"music_87ef26db_c0068","source_rev":1,"text":"我","status":"approved"}
-{"cue_id":"music_87ef26db_c0069","source_rev":1,"text":"我","status":"approved"}
-{"cue_id":"music_87ef26db_c0015","source_rev":1,"text":"我知道她喜欢我，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0016","source_rev":1,"text":"我知道她喜欢我，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0017","source_rev":1,"text":"我知道她喜欢我，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0018","source_rev":1,"text":"我知道她喜欢我，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0019","source_rev":1,"text":"我从空隙里挤进来 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0020","source_rev":1,"text":"哎呀呀呀 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0021","source_rev":1,"text":"哎呀呀呀 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0022","source_rev":1,"text":"我知道她喜欢我，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0023","source_rev":1,"text":"像金那样的腰身，我说的是卡戴珊，哎呀呀呀 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0024","source_rev":1,"text":"哎呀呀呀","status":"approved"}
-{"cue_id":"music_87ef26db_c0025","source_rev":1,"text":"啊，我从空隙里挤进来，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0026","source_rev":1,"text":"我知道她喜欢我，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0027","source_rev":1,"text":"（吟唱，无实义）","status":"approved"}
-{"cue_id":"music_87ef26db_c0028","source_rev":1,"text":"因为她是我的宝贝，嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0029","source_rev":1,"text":"像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0030","source_rev":1,"text":"我说的是卡戴珊","status":"approved"}
-{"cue_id":"music_87ef26db_c0031","source_rev":1,"text":"哎呀呀呀","status":"approved"}
-{"cue_id":"music_87ef26db_c0032","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0033","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0034","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0035","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0036","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0037","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0038","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0039","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0040","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0041","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0042","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0043","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0044","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0045","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0046","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0047","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0048","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0049","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0050","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0051","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0052","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0053","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0054","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0055","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0056","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0057","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0058","source_rev":1,"text":"她年年都这样，因为她是我的宝贝 嗯哼，像金那样的腰身","status":"approved"}
-{"cue_id":"music_87ef26db_c0059","source_rev":1,"text":"我说的是卡戴珊，哎呀呀呀 嗯哼，哎呀呀呀 嗯哼，我从空隙里挤进来 嗯哼，我知道她喜欢我 嗯哼","status":"approved"}
-{"cue_id":"music_87ef26db_c0060","source_rev":1,"text":"我知道她喜欢我 嗯 她真美啊 因为她是我的宝贝 嗯 像金那样的腰身 我说的是卡—","status":"approved"}
-{"cue_id":"music_87ef26db_c0061","source_rev":1,"text":"—戴珊 哎呀呀呀 嗯 哎呀呀呀 嗯 啊 我从空隙里挤进来 嗯 我…","status":"approved"}
-{"cue_id":"music_87ef26db_c0062","source_rev":1,"text":"姐妹，让他们别再烦你了","status":"approved"}
-{"cue_id":"music_87ef26db_c0063","source_rev":1,"text":"相信我，爱意已满满当当","status":"approved"}
-{"cue_id":"music_87ef26db_c0064","source_rev":1,"text":"划啊划 滑动","status":"approved"}
-{"cue_id":"music_87ef26db_c0065","source_rev":1,"text":"是空手道吗？","status":"approved"}
-{"cue_id":"music_87ef26db_c0066","source_rev":1,"text":"当你卷入那些纠纷时","status":"approved"}
-{"cue_id":"music_87ef26db_c0067","source_rev":1,"text":"你就是个废物","status":"approved"}
+{"cue_id":"music_87ef26db_c0013","source_rev":2,"text":"她们在你那儿玩 Kaletheka，瓦迪布萨 瓦迪布萨","status":"approved"}
+{"cue_id":"music_87ef26db_c0014","source_rev":2,"text":"我","status":"approved"}
+{"cue_id":"music_87ef26db_c0068","source_rev":2,"text":"我","status":"approved"}
+{"cue_id":"music_87ef26db_c0069","source_rev":2,"text":"我","status":"approved"}
+{"cue_id":"music_87ef26db_c0015","source_rev":2,"text":"我知道她喜欢我，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0016","source_rev":2,"text":"我知道她喜欢我，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0017","source_rev":2,"text":"我知道她喜欢我，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0018","source_rev":2,"text":"我知道她喜欢我，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0019","source_rev":2,"text":"我从空隙里挤进来 嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0020","source_rev":2,"text":"哎呀呀呀 嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0021","source_rev":2,"text":"哎呀呀呀 嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0070","source_rev":1,"text":"纯音乐","status":"approved"}
+{"cue_id":"music_87ef26db_c0022","source_rev":2,"text":"我知道她喜欢我，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0023","source_rev":2,"text":"像金那样的腰身，我说的是卡戴珊，哎呀呀呀 嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0024","source_rev":2,"text":"哎呀呀呀","status":"approved"}
+{"cue_id":"music_87ef26db_c0025","source_rev":2,"text":"啊，我从空隙里挤进来，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0026","source_rev":2,"text":"我知道她喜欢我，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0027","source_rev":2,"text":"（吟唱，无实义）","status":"approved"}
+{"cue_id":"music_87ef26db_c0028","source_rev":2,"text":"因为她是我的宝贝，嗯哼","status":"approved"}
+{"cue_id":"music_87ef26db_c0029","source_rev":2,"text":"像金那样的腰身","status":"approved"}
+{"cue_id":"music_87ef26db_c0030","source_rev":2,"text":"我说的是卡戴珊","status":"approved"}
+{"cue_id":"music_87ef26db_c0031","source_rev":2,"text":"哎呀呀呀","status":"approved"}
+{"cue_id":"music_87ef26db_c0062","source_rev":2,"text":"姐妹，让他们别再烦你了","status":"approved"}
+{"cue_id":"music_87ef26db_c0063","source_rev":2,"text":"相信我，爱意已满满当当","status":"approved"}
+{"cue_id":"music_87ef26db_c0064","source_rev":2,"text":"划啊划 滑动","status":"approved"}
+{"cue_id":"music_87ef26db_c0065","source_rev":2,"text":"是空手道吗？","status":"approved"}
+{"cue_id":"music_87ef26db_c0066","source_rev":2,"text":"当你卷入那些纠纷时","status":"approved"}
+{"cue_id":"music_87ef26db_c0067","source_rev":2,"text":"你就是个废物","status":"approved"}
 {"cue_id":"music_8f09a67f_c0001","source_rev":1,"text":"约翰。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0002","source_rev":1,"text":"我跟霍默·琼斯、大约翰·塔利，开了场大骰子局","status":"approved"}
 {"cue_id":"music_8f09a67f_c0003","source_rev":1,"text":"就在后巷。我接连掷出七点，赢走","status":"approved"}
@@ -1104,10 +1129,8 @@
 {"cue_id":"music_8f09a67f_c0015","source_rev":1,"text":"啦啦，运气来了，挡都挡不住。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0016","source_rev":1,"text":"每次我掷骰子都能赢。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0017","source_rev":1,"text":"我正准备再掷一轮。","status":"approved"}
-{"cue_id":"music_8f09a67f_c0018","source_rev":1,"text":"突然听到身后有动静，一回头，","status":"approved"}
-{"cue_id":"music_8f09a67f_c0019","source_rev":1,"text":"站着个大块头警察。他说：“你好啊，小子。”","status":"approved"}
-{"cue_id":"music_8f09a67f_c0020","source_rev":1,"text":"然后他冲我们咧嘴一笑说：\"看来我得把","status":"approved"}
-{"cue_id":"music_8f09a67f_c0021","source_rev":1,"text":"你们全抓走，这些钱都当证据没收。\"","status":"approved"}
+{"cue_id":"music_8f09a67f_c0018","source_rev":2,"text":"突然听到身后有动静，一回头站着个大块头警察。他说：“你好啊，小子。”","status":"approved"}
+{"cue_id":"music_8f09a67f_c0020","source_rev":2,"text":"然后他冲我们咧嘴一笑说：\"看来我得把你们全抓走，这些钱都当证据没收。\"","status":"approved"}
 {"cue_id":"music_8f09a67f_c0022","source_rev":1,"text":"我说：“行吧，老兄，运气来了，挡都挡不住。”","status":"approved"}
 {"cue_id":"music_8f09a67f_c0023","source_rev":1,"text":"他说：“没错，运气来了，挡都挡不住。”","status":"approved"}
 {"cue_id":"music_8f09a67f_c0024","source_rev":1,"text":"运气背了，也真是没辙。","status":"approved"}
@@ -1116,16 +1139,15 @@
 {"cue_id":"music_8f09a67f_c0027","source_rev":1,"text":"啦啦啦啦啦啦。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0028","source_rev":1,"text":"啦啦啦啦啦啦。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0029","source_rev":1,"text":"啦啦啦啦啦啦。","status":"approved"}
-{"cue_id":"music_8f09a67f_c0030","source_rev":1,"text":"运气来了，挡都挡不住。他把我们押到法庭，我简直","status":"approved"}
-{"cue_id":"music_8f09a67f_c0031","source_rev":1,"text":"不敢相信自己的眼睛，法官竟是我的老钓友。","status":"approved"}
+{"cue_id":"music_8f09a67f_c0030","source_rev":2,"text":"运气来了，挡都挡不住。他把我们押到法庭，我简直","status":"approved"}
+{"cue_id":"music_8f09a67f_c0031","source_rev":2,"text":"不敢相信自己的眼睛，法官竟是我的老钓友。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0032","source_rev":1,"text":"我说：“嘿，法官，老伙计，老朋友，我给你一百块","status":"approved"}
 {"cue_id":"music_8f09a67f_c0033","source_rev":1,"text":"一年一百，只要你帮我脱身。”","status":"approved"}
 {"cue_id":"music_8f09a67f_c0034","source_rev":1,"text":"他只让我的朋友们交了点罚款。","status":"approved"}
 {"cue_id":"music_8f09a67f_c0035","source_rev":1,"text":"转过头冲我咧嘴一笑：“杰瑞，关你九十天，","status":"approved"}
 {"cue_id":"music_8f09a67f_c0036","source_rev":1,"text":"运气来了，挡都挡不住。”我说：“可真谢谢你啊。”","status":"approved"}
 {"cue_id":"music_8f09a67f_c0037","source_rev":1,"text":"运气来了，挡都挡不住。","status":"approved"}
-{"cue_id":"music_8f09a67f_c0038","source_rev":1,"text":"运气背了，也真是没辙。你放走我朋友，却对","status":"approved"}
-{"cue_id":"music_8f09a67f_c0039","source_rev":1,"text":"我从严处罚。他说：“运气来了，挡都挡不住。”","status":"approved"}
+{"cue_id":"music_8f09a67f_c0038","source_rev":2,"text":"运气背了，也真是没辙。你放走我朋友，却对我从严处罚。他说：“运气来了，挡都挡不住。”","status":"approved"}
 {"cue_id":"music_8f09a67f_c0040","source_rev":1,"text":"我说：\"好吧法官，我告诉你一件事，在你家地盘上——","status":"approved"}
 {"cue_id":"music_8f09a67f_c0041","source_rev":1,"text":"要不是你穿着那身黑袍，我就把你踹出法院","status":"approved"}
 {"cue_id":"music_8f09a67f_c0042","source_rev":1,"text":"后门，再让你尝尝——","status":"approved"}
@@ -1167,20 +1189,23 @@
 {"cue_id":"music_98f5a27d_c0032","source_rev":1,"text":"让我为爱痴狂","status":"approved"}
 {"cue_id":"music_98f5a27d_c0033","source_rev":1,"text":"让我为爱痴狂","status":"approved"}
 {"cue_id":"music_98f5a27d_c0034","source_rev":1,"text":"让我为爱痴狂","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0001","source_rev":1,"text":"等等，靠！","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0002","source_rev":1,"text":"走吧！出发！","status":"approved"}
+{"cue_id":"music_98f5a27d_c0035","source_rev":1,"text":"[纯音乐]","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0047","source_rev":1,"text":"今晚我们要搞出一首热单 冥王","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0048","source_rev":1,"text":"出发吧 啊","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0049","source_rev":1,"text":"走起 就冲这个来 快点","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0002","source_rev":1,"text":"走吧 出发","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0003","source_rev":1,"text":"大冥王（未来） 婊子 搞他妈什么鬼？","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0004","source_rev":1,"text":"跟兄弟拎着酒滑过阿什比 你知道我们他妈人多得很","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0005","source_rev":1,"text":"他想跟我复合，听说他早没戏；别想碰女王的下面","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0006","source_rev":1,"text":"给他屁股套条 露露乐蒙 紧身裤","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0005","source_rev":2,"text":"他特别想要我 听说他是个怂货 别想从女王这儿得到半点好处","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0006","source_rev":2,"text":"给这屁股套条露露乐蒙紧身裤","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0007","source_rev":1,"text":"骗局算个屁 我们挣钱","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0008","source_rev":1,"text":"我一出场帅到要命 骚货 你永远看着都像笑话","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0009","source_rev":1,"text":"Free Pickin 婊子 我跟帮派在一起","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0010","source_rev":1,"text":"叫上兄弟，像拉起合唱团，让他们手里的 德拉科手枪 枪开嗓","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0010","source_rev":2,"text":"叫上兄弟 像唱诗班一样 让德拉科手枪开嗓","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0011","source_rev":1,"text":"呼 啪 婊子 你烧干了","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0012","source_rev":1,"text":"呼 啪 哦 婊子 我现在嗨起来了","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0013","source_rev":1,"text":"忙着搞钱，别来挡道","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0014","source_rev":1,"text":"现在是我的时间 我要操 婊子 就现在","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0014","source_rev":2,"text":"那是我的菜 我想干 婊子 就现在","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0015","source_rev":1,"text":"Yeah 我们正在印钞","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0016","source_rev":1,"text":"没错，我们现在钱到手了","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0017","source_rev":1,"text":"扭动腰肢 劈个横叉 把钞票甩他脸上","status":"approved"}
@@ -1193,16 +1218,16 @@
 {"cue_id":"music_a70a7b8c_c0024","source_rev":1,"text":"噼里啪啦！","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0025","source_rev":1,"text":"去捞笔钱吧 骚货 因为你吓不着我","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0026","source_rev":1,"text":"YK，怎么样？","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0027","source_rev":1,"text":"滚开 小骚货 哦耶 你穷得叮当响","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0027","source_rev":2,"text":"滚开 穷酸骚货 没错 你穷得叮当响","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0028","source_rev":1,"text":"我们赚完这票 还想再捞","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0029","source_rev":1,"text":"我们要赚钱，还要赚更多；跟不上节奏就出门","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0029","source_rev":2,"text":"不是满分十全十美就滚出门","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0030","source_rev":1,"text":"他馋我身子 姐在谈生意","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0031","source_rev":1,"text":"他想碰我，我就让他玩玩；我可没空，得让他掏钱","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0031","source_rev":2,"text":"我可没空耗 我在忙着搞钱","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0032","source_rev":1,"text":"我说不定会直接把它送到他脸前","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0033","source_rev":1,"text":"呼 啪 婊子 你烧干了","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0034","source_rev":1,"text":"呼 啪 哦 婊子 我现在嗨起来了","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0035","source_rev":1,"text":"忙着搞钱，别来挡道","status":"approved"}
-{"cue_id":"music_a70a7b8c_c0036","source_rev":1,"text":"现在是我的时间 我要操 婊子 就现在","status":"approved"}
+{"cue_id":"music_a70a7b8c_c0036","source_rev":2,"text":"那是我的菜 我想干 婊子 就现在","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0037","source_rev":1,"text":"Yeah 我们正在印钞","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0038","source_rev":1,"text":"没错，我们现在钱到手了","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0039","source_rev":1,"text":"扭动腰肢 劈个横叉 把钞票甩他脸上","status":"approved"}
@@ -1213,7 +1238,30 @@
 {"cue_id":"music_a70a7b8c_c0044","source_rev":1,"text":"你吓不到我！","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0045","source_rev":1,"text":"摇起那屁股 骚货","status":"approved"}
 {"cue_id":"music_a70a7b8c_c0046","source_rev":1,"text":"噼里啪啦！","status":"approved"}
-{"cue_id":"music_aaaa378f_c0001","source_rev":1,"text":"扛着一大堆枪","status":"approved"}
+{"cue_id":"music_aaaa378f_c0067","source_rev":1,"text":"迈阿密……嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿","status":"approved"}
+{"cue_id":"music_aaaa378f_c0068","source_rev":1,"text":"嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿","status":"approved"}
+{"cue_id":"music_aaaa378f_c0069","source_rev":1,"text":"嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿","status":"approved"}
+{"cue_id":"music_aaaa378f_c0070","source_rev":1,"text":"嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿 嘿","status":"approved"}
+{"cue_id":"music_aaaa378f_c0071","source_rev":1,"text":"砰！开干了 混蛋们 我们掀翻你的场子","status":"approved"}
+{"cue_id":"music_aaaa378f_c0072","source_rev":1,"text":"砰！他妈怎么了？（什么？！）","status":"approved"}
+{"cue_id":"music_aaaa378f_c0073","source_rev":1,"text":"砰！他妈怎么了？（什么？！）","status":"approved"}
+{"cue_id":"music_aaaa378f_c0074","source_rev":1,"text":"半吊子怂逼黑鬼","status":"approved"}
+{"cue_id":"music_aaaa378f_c0075","source_rev":1,"text":"干嘛那副眼神看着我 像想跟我干一架？","status":"approved"}
+{"cue_id":"music_aaaa378f_c0076","source_rev":1,"text":"我带着大家伙 不想废话 只想开枪 蠢货！","status":"approved"}
+{"cue_id":"music_aaaa378f_c0077","source_rev":1,"text":"我不喜欢你的态度 你干的破事跟那些来例假的婊子一样","status":"approved"}
+{"cue_id":"music_aaaa378f_c0078","source_rev":1,"text":"老黑鬼 你嘴巴放干净点 不然等你出门 我就堵在你家门口","status":"approved"}
+{"cue_id":"music_aaaa378f_c0079","source_rev":1,"text":"怂逼 婊子养的 跟别的黑鬼搞屁股的烂货！","status":"approved"}
+{"cue_id":"music_aaaa378f_c0080","source_rev":1,"text":"还那副眼神看我 像要去告密似的","status":"approved"}
+{"cue_id":"music_aaaa378f_c0081","source_rev":1,"text":"我他妈会动手宰了你！","status":"approved"}
+{"cue_id":"music_aaaa378f_c0082","source_rev":1,"text":"既然你都准备好了 哟！","status":"approved"}
+{"cue_id":"music_aaaa378f_c0083","source_rev":1,"text":"这事要闹大 我就直接开火","status":"approved"}
+{"cue_id":"music_aaaa378f_c0084","source_rev":1,"text":"前街也好 前排座位也好","status":"approved"}
+{"cue_id":"music_aaaa378f_c0085","source_rev":1,"text":"你敢来我地盘 那就是枪战","status":"approved"}
+{"cue_id":"music_aaaa378f_c0086","source_rev":1,"text":"嘿 我带着一把AK","status":"approved"}
+{"cue_id":"music_aaaa378f_c0087","source_rev":1,"text":"嗨起来 端着AK连吐五发","status":"approved"}
+{"cue_id":"music_aaaa378f_c0088","source_rev":1,"text":"行 让那黑鬼闹 看T-双D把你从座位上轰下去","status":"approved"}
+{"cue_id":"music_aaaa378f_c0089","source_rev":1,"text":"我戴德县所有开雪佛兰的兄弟们","status":"approved"}
+{"cue_id":"music_aaaa378f_c0001","source_rev":2,"text":"开着糖果色玩具车 扛着一大堆枪","status":"approved"}
 {"cue_id":"music_aaaa378f_c0002","source_rev":1,"text":"把悍马当玩具车玩","status":"approved"}
 {"cue_id":"music_aaaa378f_c0003","source_rev":1,"text":"有你们这帮黑鬼没见过的货","status":"approved"}
 {"cue_id":"music_aaaa378f_c0004","source_rev":1,"text":"砰！开干了！","status":"approved"}
@@ -1291,8 +1339,7 @@
 {"cue_id":"music_b3604403_c0010","source_rev":1,"text":"谁找到了谁。","status":"approved"}
 {"cue_id":"music_b3604403_c0011","source_rev":1,"text":"其实无所谓，是谁，是谁，","status":"approved"}
 {"cue_id":"music_b3604403_c0012","source_rev":1,"text":"谁找到了谁。","status":"approved"}
-{"cue_id":"music_b3604403_c0013","source_rev":1,"text":"看看你虚度了多少光阴，日子过得","status":"approved"}
-{"cue_id":"music_b3604403_c0014","source_rev":1,"text":"一团糟","status":"approved"}
+{"cue_id":"music_b3604403_c0013","source_rev":2,"text":"看看你虚度了多少光阴，日子过得一团糟","status":"approved"}
 {"cue_id":"music_b3604403_c0015","source_rev":1,"text":"我带你回家见我的家人。","status":"approved"}
 {"cue_id":"music_b3604403_c0016","source_rev":1,"text":"那不是为了考验你。","status":"approved"}
 {"cue_id":"music_b3604403_c0017","source_rev":1,"text":"我想让你看见真心，感受到","status":"approved"}
@@ -1319,7 +1366,7 @@
 {"cue_id":"music_b3604403_c0038","source_rev":1,"text":"其实无所谓，是谁，是谁。","status":"approved"}
 {"cue_id":"music_b3604403_c0039","source_rev":1,"text":"是谁……","status":"approved"}
 {"cue_id":"music_b3604403_c0040","source_rev":1,"text":"谁找到了谁……","status":"approved"}
-{"cue_id":"music_b3604403_c0041","source_rev":1,"text":"……谁找到了谁……","status":"approved"}
+{"cue_id":"music_b3604403_c0041","source_rev":1,"text":"谁找到了谁……","status":"approved"}
 {"cue_id":"music_b3604403_c0042","source_rev":1,"text":"谁找到了谁……是谁","status":"approved"}
 {"cue_id":"music_b3604403_c0043","source_rev":1,"text":"找到了谁……是谁……是谁……","status":"approved"}
 {"cue_id":"music_b3604403_c0044","source_rev":1,"text":"是谁","status":"approved"}
@@ -1333,6 +1380,7 @@
 {"cue_id":"music_b3604403_c0052","source_rev":1,"text":"爱。","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0001","source_rev":1,"text":"我始终跟不上节拍","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0002","source_rev":1,"text":"在乐园里忙得不可开交","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0025","source_rev":1,"text":"让鳄鱼坐上高位","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0003","source_rev":1,"text":"内心却总觉格格不入","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0004","source_rev":1,"text":"当一切尘埃落定","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0005","source_rev":1,"text":"我双手与烈火钢铁为伴","status":"approved"}
@@ -1341,20 +1389,26 @@
 {"cue_id":"music_bd1bdbbf_c0022","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0023","source_rev":1,"text":"成为劳动者","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0006","source_rev":1,"text":"当你们终日周旋起舞","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0026","source_rev":1,"text":"事情搞砸了 却怪到我们头上","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0007","source_rev":1,"text":"而我无法思考政治的忧伤","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0008","source_rev":1,"text":"当一切尘埃落定","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0009","source_rev":1,"text":"我双手与烈火钢铁为伴","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0010","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0011","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0024","source_rev":1,"text":"成为劳动者","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0027","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0012","source_rev":1,"text":"当一切尘埃落定","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0013","source_rev":1,"text":"我双手与烈火钢铁为伴","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0028","source_rev":1,"text":"然后一动不动地悄然溜走","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0014","source_rev":1,"text":"那些画面是我过于真实的思绪","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0015","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0016","source_rev":1,"text":"成为赤色劳动者","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0017","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0018","source_rev":1,"text":"成为劳动者","status":"approved"}
-{"cue_id":"music_bd1bdbbf_c0019","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0019","source_rev":1,"text":"时尚啊，扮演你的角色","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0029","source_rev":1,"text":"成为赤色劳动者","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0030","source_rev":1,"text":"时尚啊，扮演你的角色","status":"approved"}
+{"cue_id":"music_bd1bdbbf_c0031","source_rev":1,"text":"成为劳动者","status":"approved"}
 {"cue_id":"music_be396dcc_c0092","source_rev":1,"text":"耶","status":"approved"}
 {"cue_id":"music_be396dcc_c0093","source_rev":1,"text":"哟哟","status":"approved"}
 {"cue_id":"music_be396dcc_c0094","source_rev":1,"text":"举起来","status":"approved"}
@@ -1389,7 +1443,7 @@
 {"cue_id":"music_be396dcc_c0069","source_rev":1,"text":"然后我听说你在乱搞，还跟所有朋友吹嘘你上了她","status":"approved"}
 {"cue_id":"music_be396dcc_c0070","source_rev":1,"text":"当你知道你永远沾不上这高保真音响的东西 黑鬼 你早就着了魔 说吧","status":"approved"}
 {"cue_id":"music_be396dcc_c0071","source_rev":1,"text":"“那是谁？那是谁？”（哎，呀，呀）没戏，吹了吧","status":"approved"}
-{"cue_id":"music_be396dcc_c0072","source_rev":1,"text":"你说你跟这帮人混时 有红区的黑鬼为这婊子挥拳","status":"approved"}
+{"cue_id":"music_be396dcc_c0072","source_rev":2,"text":"你说你跟这帮人混时 有红区的黑鬼为这婊子挥拳","status":"approved"}
 {"cue_id":"music_be396dcc_c0073","source_rev":1,"text":"别不承认 黑鬼 想都别想抵赖 黑鬼","status":"approved"}
 {"cue_id":"music_be396dcc_c0074","source_rev":1,"text":"你吹牛说你也玩过火 黑鬼","status":"approved"}
 {"cue_id":"music_be396dcc_c0075","source_rev":1,"text":"不知道你的名字，但事实仍摆在那","status":"approved"}
@@ -1416,7 +1470,7 @@
 {"cue_id":"music_be396dcc_c0040","source_rev":1,"text":"你表达爱的方式就是付钱给我","status":"approved"}
 {"cue_id":"music_be396dcc_c0121","source_rev":1,"text":"游戏室已经关门，别踏进我的地盘","status":"approved"}
 {"cue_id":"music_be396dcc_c0042","source_rev":1,"text":"要知道我把黑鬼们整得像白粉一样嗨","status":"approved"}
-{"cue_id":"music_be396dcc_c0122","source_rev":1,"text":"混蛋们总是缠着黑鬼的……","status":"approved"}
+{"cue_id":"music_be396dcc_c0122","source_rev":1,"text":"混蛋们总是缠着黑鬼的","status":"approved"}
 {"cue_id":"music_be396dcc_c0123","source_rev":1,"text":"想审我的货 跟突击测验似的 黑鬼 这是什么？行","status":"approved"}
 {"cue_id":"music_be396dcc_c0124","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
 {"cue_id":"music_be396dcc_c0087","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
@@ -1430,13 +1484,13 @@
 {"cue_id":"music_be396dcc_c0131","source_rev":1,"text":"想干一场吗 黑鬼？没什么大不了的 黑鬼","status":"approved"}
 {"cue_id":"music_be396dcc_c0132","source_rev":1,"text":"我们放开了 黑鬼 我们掌控全场 黑鬼","status":"approved"}
 {"cue_id":"music_be396dcc_c0133","source_rev":1,"text":"想干一场吗 黑鬼？没什么大不了的 黑鬼 行吧","status":"approved"}
-{"cue_id":"music_be396dcc_c0134","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
-{"cue_id":"music_be396dcc_c0089","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
-{"cue_id":"music_be396dcc_c0135","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
-{"cue_id":"music_be396dcc_c0136","source_rev":1,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
-{"cue_id":"music_be396dcc_c0137","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
-{"cue_id":"music_be396dcc_c0090","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
-{"cue_id":"music_be396dcc_c0091","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0134","source_rev":2,"text":"哎 呀 呀 呀 呀 呀 呀 呀 呀 呀 呀 呀 呀 呀","status":"approved"}
+{"cue_id":"music_be396dcc_c0135","source_rev":2,"text":"那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁","status":"approved"}
+{"cue_id":"music_be396dcc_c0138","source_rev":1,"text":"想混进我的团队？（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0137","source_rev":2,"text":"那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁","status":"approved"}
+{"cue_id":"music_be396dcc_c0090","source_rev":2,"text":"那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁 那是谁","status":"approved"}
+{"cue_id":"music_be396dcc_c0139","source_rev":1,"text":"想混进我的团队","status":"approved"}
+{"cue_id":"music_cc73653f_c0023","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_cc73653f_c0001","source_rev":1,"text":"我跑了一英里又一英里又一英里","status":"approved"}
 {"cue_id":"music_cc73653f_c0002","source_rev":1,"text":"因为我的信念坚定，我无所畏惧，我知道我是被选中的人","status":"approved"}
 {"cue_id":"music_cc73653f_c0003","source_rev":1,"text":"不断获胜是我们喜欢玩的游戏","status":"approved"}
@@ -1446,6 +1500,7 @@
 {"cue_id":"music_cc73653f_c0007","source_rev":1,"text":"赢是一场我们喜欢玩的游戏","status":"approved"}
 {"cue_id":"music_cc73653f_c0008","source_rev":1,"text":"赢是一场我们喜欢玩的游戏","status":"approved"}
 {"cue_id":"music_cc73653f_c0009","source_rev":1,"text":"必须成为赢家","status":"approved"}
+{"cue_id":"music_cc73653f_c0024","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_cc73653f_c0010","source_rev":1,"text":"当夜晚来临","status":"approved"}
 {"cue_id":"music_cc73653f_c0011","source_rev":1,"text":"当夜晚来临","status":"approved"}
 {"cue_id":"music_cc73653f_c0012","source_rev":1,"text":"有些人赢，有些人输","status":"approved"}
@@ -1477,20 +1532,23 @@
 {"cue_id":"music_ce0e7931_c0016","source_rev":1,"text":"其余皆是空中楼阁","status":"approved"}
 {"cue_id":"music_ce0e7931_c0017","source_rev":1,"text":"我总在思索何时能扭转这困局","status":"approved"}
 {"cue_id":"music_ce0e7931_c0018","source_rev":1,"text":"在恐惧中生活，直到一切都不复存在","status":"approved"}
-{"cue_id":"music_ce0e7931_c0019","source_rev":1,"text":"所有孩子齐声呼喊：","status":"approved"}
+{"cue_id":"music_ce0e7931_c0019","source_rev":1,"text":"所有孩子都在说","status":"approved"}
 {"cue_id":"music_ce0e7931_c0020","source_rev":1,"text":"我们不需要另一个英雄","status":"approved"}
-{"cue_id":"music_ce0e7931_c0021","source_rev":1,"text":"生命该当如何度过？","status":"approved"}
-{"cue_id":"music_ce0e7931_c0022","source_rev":1,"text":"我们只留下一道印记","status":"approved"}
-{"cue_id":"music_ce0e7931_c0023","source_rev":1,"text":"我们的故事会如炬火闪耀 或湮灭于黑暗？","status":"approved"}
-{"cue_id":"music_ce0e7931_c0024","source_rev":1,"text":"是要么得到一切，要么一无所有吗？","status":"approved"}
+{"cue_id":"music_ce0e7931_c0032","source_rev":1,"text":"我们不需要知道回家的路","status":"approved"}
+{"cue_id":"music_ce0e7931_c0033","source_rev":1,"text":"我们只想要雷霆穹顶之外的生活","status":"approved"}
+{"cue_id":"music_ce0e7931_c0021","source_rev":1,"text":"那我们要如何度过一生？","status":"approved"}
+{"cue_id":"music_ce0e7931_c0022","source_rev":1,"text":"我们只留下一个印记","status":"approved"}
+{"cue_id":"music_ce0e7931_c0023","source_rev":2,"text":"我们的故事会像光一样闪耀吗","status":"approved"}
+{"cue_id":"music_ce0e7931_c0034","source_rev":1,"text":"还是在黑暗中结束？","status":"approved"}
+{"cue_id":"music_ce0e7931_c0024","source_rev":1,"text":"是一切，还是一无所有？","status":"approved"}
 {"cue_id":"music_ce0e7931_c0025","source_rev":1,"text":"我们不需要另一个英雄","status":"approved"}
-{"cue_id":"music_ce0e7931_c0029","source_rev":1,"text":"我们不需要另一个英雄","status":"approved"}
-{"cue_id":"music_ce0e7931_c0030","source_rev":1,"text":"也不需归途的指引","status":"approved"}
-{"cue_id":"music_ce0e7931_c0031","source_rev":1,"text":"只渴望雷霆穹顶外的生活","status":"approved"}
-{"cue_id":"music_ce0e7931_c0026","source_rev":1,"text":"所有孩子齐声呼喊：","status":"approved"}
+{"cue_id":"music_ce0e7931_c0030","source_rev":1,"text":"我们不需要知道回家的路","status":"approved"}
+{"cue_id":"music_ce0e7931_c0031","source_rev":2,"text":"我们只想要雷霆穹顶之外的生活","status":"approved"}
+{"cue_id":"music_ce0e7931_c0026","source_rev":1,"text":"所有孩子都在说","status":"approved"}
 {"cue_id":"music_ce0e7931_c0027","source_rev":1,"text":"我们不需要另一个英雄","status":"approved"}
 {"cue_id":"music_ce0e7931_c0028","source_rev":1,"text":"我们不需要另一个英雄","status":"approved"}
-{"cue_id":"music_d2c59a22_c0001","source_rev":1,"text":"月球漫步-警察乐队","status":"approved"}
+{"cue_id":"music_ce0e7931_c0035","source_rev":1,"text":"我们不需要知道回家的路","status":"approved"}
+{"cue_id":"music_ce0e7931_c0036","source_rev":1,"text":"我们只想要雷霆穹顶之外的生活","status":"approved"}
 {"cue_id":"music_d2c59a22_c0002","source_rev":1,"text":"大步迈出","status":"approved"}
 {"cue_id":"music_d2c59a22_c0003","source_rev":1,"text":"月球漫步","status":"approved"}
 {"cue_id":"music_d2c59a22_c0004","source_rev":1,"text":"希望我的腿别折断","status":"approved"}
@@ -1531,6 +1589,20 @@
 {"cue_id":"music_d2c59a22_c0039","source_rev":1,"text":"明天又是新的一天","status":"approved"}
 {"cue_id":"music_d2c59a22_c0040","source_rev":1,"text":"你且待着","status":"approved"}
 {"cue_id":"music_d2c59a22_c0041","source_rev":1,"text":"我不妨尽情玩乐","status":"approved"}
+{"cue_id":"music_d2c59a22_c0042","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0043","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0044","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0045","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0046","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0047","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0048","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0049","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0050","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0051","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0052","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0053","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0054","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
+{"cue_id":"music_d2c59a22_c0055","source_rev":1,"text":"坚持下去，坚持下去","status":"approved"}
 {"cue_id":"music_e58bf67b_c0001","source_rev":1,"text":"苏茜很少外出游荡","status":"approved"}
 {"cue_id":"music_e58bf67b_c0002","source_rev":1,"text":"她偏爱在夜里卧床","status":"approved"}
 {"cue_id":"music_e58bf67b_c0003","source_rev":1,"text":"世间万物都太过纷扰","status":"approved"}
@@ -1573,6 +1645,7 @@
 {"cue_id":"music_e58bf67b_c0040","source_rev":1,"text":"总是一成不变","status":"approved"}
 {"cue_id":"music_e7467541_c0001","source_rev":1,"text":"耶","status":"approved"}
 {"cue_id":"music_e7467541_c0002","source_rev":1,"text":"耶","status":"approved"}
+{"cue_id":"music_e7467541_c0024","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_e7467541_c0003","source_rev":1,"text":"想骑的话","status":"approved"}
 {"cue_id":"music_e7467541_c0004","source_rev":1,"text":"别骑白马","status":"approved"}
 {"cue_id":"music_e7467541_c0005","source_rev":1,"text":"想骑的话","status":"approved"}
@@ -1595,7 +1668,7 @@
 {"cue_id":"music_e7467541_c0022","source_rev":1,"text":"小白马","status":"approved"}
 {"cue_id":"music_e7467541_c0023","source_rev":1,"text":"小白马","status":"approved"}
 {"cue_id":"music_ee251418_c0001","source_rev":1,"text":"我在一个细雨蒙蒙的早晨醒来","status":"approved"}
-{"cue_id":"music_ee251418_c0002","source_rev":1,"text":"一列客运火车从弯道驶来","status":"approved"}
+{"cue_id":"music_ee251418_c0002","source_rev":2,"text":"一列客运火车从弯道驶来","status":"approved"}
 {"cue_id":"music_ee251418_c0003","source_rev":1,"text":"听到有人唱约德尔调，还有流浪汉的呻吟","status":"approved"}
 {"cue_id":"music_ee251418_c0004","source_rev":1,"text":"吉米死了，他已经走了很久了","status":"approved"}
 {"cue_id":"music_ee251418_c0005","source_rev":1,"text":"已走了很久，已走了很久","status":"approved"}
@@ -1604,6 +1677,7 @@
 {"cue_id":"music_ee251418_c0008","source_rev":1,"text":"想把兔子从圆木里弄出来","status":"approved"}
 {"cue_id":"music_ee251418_c0009","source_rev":1,"text":"你必须做一个无情的手势 像一条狗","status":"approved"}
 {"cue_id":"music_ee251418_c0010","source_rev":1,"text":"像一条狗 像一条狗 耶","status":"approved"}
+{"cue_id":"music_ee251418_c0020","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_ee251418_c0011","source_rev":1,"text":"嗯 我有一个好女人 我这是怎么了","status":"approved"}
 {"cue_id":"music_ee251418_c0012","source_rev":1,"text":"是什么让我想爱上每一个我曾见过的女人","status":"approved"}
 {"cue_id":"music_ee251418_c0013","source_rev":1,"text":"我遇到她时就很轻浮 现在又是一样","status":"approved"}
@@ -1631,6 +1705,7 @@
 {"cue_id":"music_ef2bc6e1_c0016","source_rev":1,"text":"如果我有一张你的照片","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0017","source_rev":1,"text":"或什么能让我想起你","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0018","source_rev":1,"text":"我何必将一生都耗在空想中","status":"approved"}
+{"cue_id":"music_ef2bc6e1_c0028","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0019","source_rev":1,"text":"不是你说的话语","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0020","source_rev":1,"text":"不是你做的事","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0021","source_rev":1,"text":"可一定还有别的什么","status":"approved"}
@@ -1640,6 +1715,7 @@
 {"cue_id":"music_ef2bc6e1_c0025","source_rev":1,"text":"如果我有一张你的照片","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0026","source_rev":1,"text":"或什么能让我想起你","status":"approved"}
 {"cue_id":"music_ef2bc6e1_c0027","source_rev":1,"text":"我何必将一生都耗在空想中","status":"approved"}
+{"cue_id":"music_ef2bc6e1_c0029","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_f66ccd77_c0001","source_rev":1,"text":"Yeah, yeah","status":"approved"}
 {"cue_id":"music_f66ccd77_c0002","source_rev":1,"text":"让我彻底，彻底敞开心扉","status":"approved"}
 {"cue_id":"music_f66ccd77_c0003","source_rev":1,"text":"他身上带着一把.45口径的枪","status":"approved"}
@@ -1647,8 +1723,7 @@
 {"cue_id":"music_f66ccd77_c0005","source_rev":1,"text":"他嘴上总是要抽点什么","status":"approved"}
 {"cue_id":"music_f66ccd77_c0006","source_rev":1,"text":"他什么都不担心","status":"approved"}
 {"cue_id":"music_f66ccd77_c0007","source_rev":1,"text":"因为他没什么好失去的","status":"approved"}
-{"cue_id":"music_f66ccd77_c0008","source_rev":1,"text":"我喜欢","status":"approved"}
-{"cue_id":"music_f66ccd77_c0009","source_rev":1,"text":"冰镇的烈性酒","status":"approved"}
+{"cue_id":"music_f66ccd77_c0008","source_rev":2,"text":"我喜欢冰镇的烈性酒","status":"approved"}
 {"cue_id":"music_f66ccd77_c0010","source_rev":1,"text":"日短夜长","status":"approved"}
 {"cue_id":"music_f66ccd77_c0011","source_rev":1,"text":"在窗外抽着万宝路","status":"approved"}
 {"cue_id":"music_f66ccd77_c0012","source_rev":1,"text":"向天空竖起中指","status":"approved"}

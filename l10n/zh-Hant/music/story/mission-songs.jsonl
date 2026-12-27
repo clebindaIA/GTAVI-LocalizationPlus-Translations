@@ -76,7 +76,7 @@
 {"cue_id":"music_mission_edit_02_c0026","source_rev":1,"text":"有時候　我也會想","status":"approved"}
 {"cue_id":"music_mission_edit_02_c0027","source_rev":1,"text":"難道這一切　只是早晚的事","status":"approved"}
 {"cue_id":"music_mission_edit_02_c0028","source_rev":1,"text":"再美的事　也要走到盡頭","status":"approved"}
-{"cue_id":"music_mission_edit_02_c0029","source_rev":1,"text":"若真有那麼一天……","status":"approved"}
+{"cue_id":"music_mission_edit_02_c0029","source_rev":1,"text":"若真有那麼一天","status":"approved"}
 {"cue_id":"music_mission_edit_03_c0001","source_rev":1,"text":"我已不在這裏","status":"approved"}
 {"cue_id":"music_mission_edit_03_c0002","source_rev":1,"text":"讓他們看吧　我受夠了　受夠你了","status":"approved"}
 {"cue_id":"music_mission_edit_03_c0003","source_rev":1,"text":"甩掉你的慾念吧","status":"approved"}
@@ -99,6 +99,7 @@
 {"cue_id":"music_mission_edit_05_c0010","source_rev":1,"text":"該乘一葉小舟　漂在海上","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0011","source_rev":1,"text":"你該挽着心上人","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0012","source_rev":1,"text":"你該去能自由呼吸的地方","status":"approved"}
+{"cue_id":"music_mission_edit_05_c0028","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0013","source_rev":1,"text":"遠走吧　去找個心愛的人","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0014","source_rev":1,"text":"遠走吧　讓心給你帶路","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0015","source_rev":1,"text":"你值得有個地方　爲你遮風擋雨","status":"approved"}
@@ -108,6 +109,7 @@
 {"cue_id":"music_mission_edit_05_c0019","source_rev":1,"text":"離那些煩心事　遠遠的","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0020","source_rev":1,"text":"你該去能自由呼吸的地方","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0021","source_rev":1,"text":"你該去能自由呼吸的地方","status":"approved"}
+{"cue_id":"music_mission_edit_05_c0029","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0022","source_rev":1,"text":"你該在野花叢中","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0023","source_rev":1,"text":"你該在我身旁","status":"approved"}
 {"cue_id":"music_mission_edit_05_c0024","source_rev":1,"text":"離那些煩心事　遠遠的","status":"approved"}
@@ -126,6 +128,7 @@
 {"cue_id":"music_mission_edit_05b_c0010","source_rev":1,"text":"該乘一葉小舟　漂在海上","status":"approved"}
 {"cue_id":"music_mission_edit_05b_c0011","source_rev":1,"text":"你該挽着心上人","status":"approved"}
 {"cue_id":"music_mission_edit_05b_c0012","source_rev":1,"text":"你該去能自由呼吸的地方","status":"approved"}
+{"cue_id":"music_mission_edit_05b_c0026","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_05b_c0013","source_rev":1,"text":"遠走吧　去找個心愛的人","status":"approved"}
 {"cue_id":"music_mission_edit_05b_c0014","source_rev":1,"text":"遠走吧　讓心給你帶路","status":"approved"}
 {"cue_id":"music_mission_edit_05b_c0015","source_rev":1,"text":"你值得有個地方　爲你遮風擋雨","status":"approved"}
@@ -147,6 +150,7 @@
 {"cue_id":"music_mission_edit_06_c0006","source_rev":1,"text":"救回我自己的靈魂","status":"approved"}
 {"cue_id":"music_mission_edit_06_c0007","source_rev":1,"text":"可是愛這條路　好長　好長","status":"approved"}
 {"cue_id":"music_mission_edit_06_c0008","source_rev":1,"text":"愛這條路　好長　好長","status":"approved"}
+{"cue_id":"music_mission_edit_06_c0013","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_06_c0009","source_rev":1,"text":"愛這條路　好長　好長","status":"approved"}
 {"cue_id":"music_mission_edit_06_c0010","source_rev":1,"text":"愛這條路　好長　好長","status":"approved"}
 {"cue_id":"music_mission_edit_06_c0011","source_rev":1,"text":"愛這條路　好長　好長","status":"approved"}
@@ -164,7 +168,7 @@
 {"cue_id":"music_mission_edit_07_c0011","source_rev":1,"text":"我永遠忘不了　那一刻有多好","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0012","source_rev":1,"text":"你終於把我擁進懷裏","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0013","source_rev":1,"text":"寶貝　我永遠不會後悔","status":"approved"}
-{"cue_id":"music_mission_edit_07_c0014","source_rev":1,"text":"短短幾個鐘頭　夠我回想一輩子","status":"approved"}
+{"cue_id":"music_mission_edit_07_c0014","source_rev":1,"text":"短短几個鐘頭　夠我回想一輩子","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0015","source_rev":1,"text":"可惜啊　有句話我想告訴你","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0016","source_rev":1,"text":"這一切　我都明白","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0017","source_rev":1,"text":"是啊　已經過了這麼久","status":"approved"}
@@ -177,7 +181,7 @@
 {"cue_id":"music_mission_edit_07_c0024","source_rev":1,"text":"我會永遠記得　那一刻有多好","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0025","source_rev":1,"text":"你終於吻了我","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0026","source_rev":1,"text":"寶貝　我永遠不會後悔","status":"approved"}
-{"cue_id":"music_mission_edit_07_c0027","source_rev":1,"text":"短短幾個鐘頭　夠我回想一輩子","status":"approved"}
+{"cue_id":"music_mission_edit_07_c0027","source_rev":1,"text":"短短几個鐘頭　夠我回想一輩子","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0028","source_rev":1,"text":"直到永遠……","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0029","source_rev":1,"text":"可你眼裏的那點光","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0030","source_rev":1,"text":"讓我一下就明白","status":"approved"}
@@ -187,7 +191,7 @@
 {"cue_id":"music_mission_edit_07_c0034","source_rev":1,"text":"我永遠忘不了　那一刻有多好","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0035","source_rev":1,"text":"你終於把我擁進懷裏","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0036","source_rev":1,"text":"寶貝　我永遠不會後悔","status":"approved"}
-{"cue_id":"music_mission_edit_07_c0037","source_rev":1,"text":"短短幾個鐘頭　夠我回想一輩子","status":"approved"}
+{"cue_id":"music_mission_edit_07_c0037","source_rev":1,"text":"短短几個鐘頭　夠我回想一輩子","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0038","source_rev":1,"text":"可惜啊　有句話我想告訴你","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0039","source_rev":1,"text":"這一切　我都明白","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0040","source_rev":1,"text":"是啊　已經過了這麼久","status":"approved"}
@@ -200,7 +204,7 @@
 {"cue_id":"music_mission_edit_07_c0047","source_rev":1,"text":"我會永遠記得　那一刻有多好","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0048","source_rev":1,"text":"你終於吻了我","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0049","source_rev":1,"text":"寶貝　我永遠不會後悔","status":"approved"}
-{"cue_id":"music_mission_edit_07_c0050","source_rev":1,"text":"短短幾個鐘頭　夠我回想一輩子","status":"approved"}
+{"cue_id":"music_mission_edit_07_c0050","source_rev":1,"text":"短短几個鐘頭　夠我回想一輩子","status":"approved"}
 {"cue_id":"music_mission_edit_07_c0051","source_rev":1,"text":"直到永遠……","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0001","source_rev":1,"text":"心底那股骯髒的感覺　甩也甩不掉","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0002","source_rev":1,"text":"腦子燒得發燙　渾身都在痛","status":"approved"}
@@ -216,6 +220,7 @@
 {"cue_id":"music_mission_edit_08_c0012","source_rev":1,"text":"終歸是血肉之軀","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0013","source_rev":1,"text":"我怎麼偏偏放不下","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0014","source_rev":1,"text":"我徘徊在兩個世界之間","status":"approved"}
+{"cue_id":"music_mission_edit_08_c0028","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0015","source_rev":1,"text":"我知道　女人終歸是血肉之軀","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0016","source_rev":1,"text":"終歸是血肉之軀","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0017","source_rev":1,"text":"我怎麼偏偏放不下","status":"approved"}
@@ -226,6 +231,7 @@
 {"cue_id":"music_mission_edit_08_c0022","source_rev":1,"text":"我徘徊在兩個世界之間","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0023","source_rev":1,"text":"我徘徊在兩個世界之間","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0024","source_rev":1,"text":"我徘徊在兩個世界之間","status":"approved"}
+{"cue_id":"music_mission_edit_08_c0029","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0025","source_rev":1,"text":"我徘徊在兩個世界之間","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0026","source_rev":1,"text":"噢　是啊　是啊","status":"approved"}
 {"cue_id":"music_mission_edit_08_c0027","source_rev":1,"text":"我徘徊在兩個世界之間","status":"approved"}
@@ -245,6 +251,7 @@
 {"cue_id":"music_mission_edit_09_c0014","source_rev":1,"text":"把我的心撕成兩半","status":"approved"}
 {"cue_id":"music_mission_edit_09_c0015","source_rev":1,"text":"可讓我動心的也是你","status":"approved"}
 {"cue_id":"music_mission_edit_09_c0016","source_rev":1,"text":"沒錯　就是你","status":"approved"}
+{"cue_id":"music_mission_edit_09_c0041","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_09_c0017","source_rev":1,"text":"我就當那個穿燈芯絨褲的小子","status":"approved"}
 {"cue_id":"music_mission_edit_09_c0018","source_rev":1,"text":"你就當高中舞會上的那個姑娘","status":"approved"}
 {"cue_id":"music_mission_edit_09_c0019","source_rev":1,"text":"不管我去哪兒　都跟我一起跑","status":"approved"}
@@ -285,6 +292,7 @@
 {"cue_id":"music_mission_edit_09b_c0014","source_rev":1,"text":"把我的心撕成兩半","status":"approved"}
 {"cue_id":"music_mission_edit_09b_c0015","source_rev":1,"text":"可讓我動心的也是你","status":"approved"}
 {"cue_id":"music_mission_edit_09b_c0016","source_rev":1,"text":"沒錯　就是你","status":"approved"}
+{"cue_id":"music_mission_edit_09b_c0033","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_09b_c0017","source_rev":1,"text":"我就當那個穿燈芯絨褲的小子","status":"approved"}
 {"cue_id":"music_mission_edit_09b_c0018","source_rev":1,"text":"你就當高中舞會上的那個姑娘","status":"approved"}
 {"cue_id":"music_mission_edit_09b_c0019","source_rev":1,"text":"不管我去哪兒　都跟我一起跑","status":"approved"}
@@ -404,6 +412,7 @@
 {"cue_id":"music_mission_edit_12_c0018","source_rev":1,"text":"我可不想回家　再也不回去","status":"approved"}
 {"cue_id":"music_mission_edit_12_c0019","source_rev":1,"text":"這日子簡直就像在天堂　就像在天堂","status":"approved"}
 {"cue_id":"music_mission_edit_12_c0020","source_rev":1,"text":"我可不想回家","status":"approved"}
+{"cue_id":"music_mission_edit_12_c0029","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_12_c0021","source_rev":1,"text":"噢　這日子簡直就像在天堂","status":"approved"}
 {"cue_id":"music_mission_edit_12_c0022","source_rev":1,"text":"我可不想回家　不想走","status":"approved"}
 {"cue_id":"music_mission_edit_12_c0023","source_rev":1,"text":"這日子簡直就像在天堂","status":"approved"}
@@ -427,6 +436,7 @@
 {"cue_id":"music_mission_edit_12b_c0013","source_rev":1,"text":"我可不想回家　再也不回去","status":"approved"}
 {"cue_id":"music_mission_edit_12b_c0014","source_rev":1,"text":"這日子簡直就像在天堂　就像在天堂","status":"approved"}
 {"cue_id":"music_mission_edit_12b_c0015","source_rev":1,"text":"我可不想回家","status":"approved"}
+{"cue_id":"music_mission_edit_12b_c0024","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_mission_edit_12b_c0016","source_rev":1,"text":"噢　這日子簡直就像在天堂","status":"approved"}
 {"cue_id":"music_mission_edit_12b_c0017","source_rev":1,"text":"我可不想回家　不想走","status":"approved"}
 {"cue_id":"music_mission_edit_12b_c0018","source_rev":1,"text":"這日子簡直就像在天堂","status":"approved"}
@@ -544,7 +554,7 @@
 {"cue_id":"music_mission_edit_16b_c0034","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
 {"cue_id":"music_mission_edit_16b_c0035","source_rev":1,"text":"你瞧　你瞧","status":"approved"}
 {"cue_id":"music_mission_edit_16b_c0036","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
-{"cue_id":"music_mission_edit_16b_c0037","source_rev":1,"text":"我都能想像那是我","status":"approved"}
+{"cue_id":"music_mission_edit_16b_c0037","source_rev":1,"text":"我都能想象那是我","status":"approved"}
 {"cue_id":"music_mission_edit_16b_c0038","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
 {"cue_id":"music_mission_edit_16b_c0039","source_rev":1,"text":"太容易了","status":"approved"}
 {"cue_id":"music_mission_edit_16b_c0040","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
@@ -564,7 +574,7 @@
 {"cue_id":"music_mission_edit_16c_c0008","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
 {"cue_id":"music_mission_edit_16c_c0009","source_rev":1,"text":"你瞧　你瞧","status":"approved"}
 {"cue_id":"music_mission_edit_16c_c0010","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
-{"cue_id":"music_mission_edit_16c_c0011","source_rev":1,"text":"我都能想像那是我","status":"approved"}
+{"cue_id":"music_mission_edit_16c_c0011","source_rev":1,"text":"我都能想象那是我","status":"approved"}
 {"cue_id":"music_mission_edit_16c_c0012","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
 {"cue_id":"music_mission_edit_16c_c0013","source_rev":1,"text":"太容易了","status":"approved"}
 {"cue_id":"music_mission_edit_16c_c0014","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
@@ -575,7 +585,7 @@
 {"cue_id":"music_mission_edit_16c_c0019","source_rev":1,"text":"我也要姑娘倒貼","status":"approved"}
 {"cue_id":"music_mission_edit_16c_c0020","source_rev":1,"text":"這哪叫幹活","status":"approved"}
 {"cue_id":"music_mission_edit_16d_c0001","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
-{"cue_id":"music_mission_edit_16d_c0002","source_rev":1,"text":"我都能想像那是我","status":"approved"}
+{"cue_id":"music_mission_edit_16d_c0002","source_rev":1,"text":"我都能想象那是我","status":"approved"}
 {"cue_id":"music_mission_edit_16d_c0003","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
 {"cue_id":"music_mission_edit_16d_c0004","source_rev":1,"text":"太容易了","status":"approved"}
 {"cue_id":"music_mission_edit_16d_c0005","source_rev":1,"text":"鈔票白拿　姑娘還倒貼","status":"approved"}
